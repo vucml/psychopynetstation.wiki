@@ -10,7 +10,6 @@
     * [Sound Library](PsychoPy)
   * [NetStation](PsychoPy)
     * [Workbench](PsychoPy)
-<br>
 * [Basic Runthrough](page name)
   * [Running Experiment](page name)
   * [Using log files](page name)
