@@ -7,8 +7,8 @@ PsychoPy's official download page has a more detailed information if you want to
 To download PsychoPy, go to PsychoPy GitHub page, which shows all the latest release versions.
 https://github.com/psychopy/psychopy/releases
 PsychoPy 3 is available in beta version, which also implies it could be unstable. Our lab is currently using version 1.90.3,  so you need to scroll down/possibly go to next page to find for the correct version. See below for screenshot: 
-
-We want to get the standalone version of PsychoPy, which means it comes with all the other necessary/important packages that would help us code the experiment. This way, we could just use PsychoPy's interface alone to build and complete a whole experiment. 
+![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/psychopyinstall.png)
+We want to get the standalone version of PxsychoPy, which means it comes with all the other necessary/important packages that would help us code the experiment. This way, we could just use PsychoPy's interface alone to build and complete a whole experiment. 
 
 * For Mac users, choose: 
 **StandalonePsychoPy2_PY3-1.90.3-MacOS.dmg**
