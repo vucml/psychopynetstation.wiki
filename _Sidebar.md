@@ -2,7 +2,7 @@
 * [Installation](Installation)
   * [PsychoPy](PsychoPy)
   * [NetStation](PsychoPy)
-* [Hardware Setup](page name)
+* [Hardware Setup](pagename)
   * [Hardware Layout](page name)
   * [Ethernet](page name)
 * [Software Setup](page name)
