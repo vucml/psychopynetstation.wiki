@@ -11,12 +11,12 @@ PsychoPy 3 is available in beta version, which also implies it could be unstable
 We want to get the standalone version of PsychoPy, which means it comes with all the other necessary/important packages that would help us code the experiment. This way, we could just use PsychoPy's interface alone to build and complete a whole experiment. 
 
 * For Mac users, choose: 
-StandalonePsychoPy2_PY3-1.90.3-MacOS.dmg
+**StandalonePsychoPy2_PY3-1.90.3-MacOS.dmg**
 
 * For Windows users, choose: 
-StandalonePsychoPy2_PY3-1.90.3-win32.exe
+**StandalonePsychoPy2_PY3-1.90.3-win32.exe**
 
-Unpack the downloaded file, and follow the instructions. Please reach out to one of the lab manager/RAs if you have trouble downloading and running the program with specific error code/message.
+Unpack the downloaded file, and follow the instructions. If you have trouble installing, please reach out to one of the lab manager/RAs with specific error code/message.
 
 * If you do not have Python 3, you might face an error because PsychoPy_PY3 uses Python3. If you do not have Python 3.X or any Python installed in your device, refer to: https://www.python.org/downloads/
  
