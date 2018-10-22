@@ -4,9 +4,18 @@ https://drive.google.com/file/d/0B388xdH0Vxl2VUxEWVRHMzFKUlk/view
 
 
 
-[PsychoPy's official download page](http://psychopy.org/installation.html) has more detailed information. Otherwise, see below for summary version and to setup according to our lab configuration.
+## Overall Layout: 
+Hardware layout comprises of three main components: 
+    * NetStation computer (green dotted area)
+    * PsychoPy/stimulus computer (black dotted area)
+    * Photocell/av device (orange dotted area)
 
-## Pre-Setup: 
+Screenshot below is modified version to match our current lab setting. 
+<br><br>
+![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/hardwarelayout.png)
+<br><br>
+Original image can be found in [EGI Audio/Visual Device Technical Manual](https://drive.google.com/file/d/0B388xdH0Vxl2VUxEWVRHMzFKUlk/view). 
+
 
 1. First check if you have Python 3.X installed on your device.
     
