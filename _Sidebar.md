@@ -15,4 +15,4 @@
 * [Trouble Shooting](pagename)
   * [PsychoPy Sound](pagename)
 * [Photocell and DIN](Photocell_DIN)
-  * [NetStation Sending Events](pagename)
+* [PyNetStation Sending Events](PyNetStation_Sending_Events)
