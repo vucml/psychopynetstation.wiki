@@ -1,11 +1,20 @@
 [PsychoPy's official download page](http://psychopy.org/installation.html) has more detailed information. Otherwise, see below for summary version and to setup according to our lab configuration.
 
 ## Easy Install: 
-1. Go to PsychoPy GitHub page, which shows all the latest release versions
+1. First check if you have Python 3.X installed on your device.
+  * For Mac users, use spotlight to search for 'terminal'
+
+  * For Windows users, open command prompt via Start>>Program Files>>Accessories>>Command Prompt
+
+  * Once terminal is open, type: `python3`. 
+
+
+2. Go to PsychoPy GitHub page, which shows all the latest release versions
 
   https://github.com/psychopy/psychopy/releases
 
-2. Search for version 1.90.3. Because beta 3 is currently being released, you might have to scroll down to next page to find 1.90.3. Sample screenshot is below: 
+
+3. Search for version 1.90.3. Because beta 3 is currently being released, you might have to scroll down to next page to find 1.90.3. Refer to screenshot below if you are confused. 
 <br><br>
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/psychopyinstall.png)
 <br><br>
@@ -15,7 +24,8 @@
   * For Windows users, choose: 
 >**StandalonePsychoPy2_PY3-1.90.3-win32.exe**
 
-  * NOTE: If your device does not have Python 3.X installed, download **StandalonePsychoPy2-1.90.3** without the **PY3** label
+  * NOTE: If your device does not have Python 3.X installed, download **StandalonePsychoPy2-1.90.3** without the "**PY3**" label
+
 
 3. Unpack the downloaded file, and follow the instructions. If you have trouble installing, please reach out to one of the lab manager/RAs with specific error code/message.
 
