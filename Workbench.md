@@ -1,0 +1,1 @@
+See NetStation Acquisition Technical Manual for detail 
