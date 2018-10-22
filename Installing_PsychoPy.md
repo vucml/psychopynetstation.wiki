@@ -1,6 +1,7 @@
 [PsychoPy's official download page](http://psychopy.org/installation.html) has more detailed information. Otherwise, see below for summary version and to setup according to our lab configuration.
 
 ## Easy Install: 
+
 1. First check if you have Python 3.X installed on your device.
   * For Mac users, use spotlight to search for 'terminal'
 
