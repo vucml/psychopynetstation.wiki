@@ -24,20 +24,19 @@
 <br><br>
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/psychopyinstall.png)
 <br><br>
-  * For Mac users, choose: 
+    - For Mac users, choose: 
 >**StandalonePsychoPy2_PY3-1.90.3-MacOS.dmg**
 
-  * For Windows users, choose: 
+    - For Windows users, choose: 
 >**StandalonePsychoPy2_PY3-1.90.3-win32.exe**
 
-  * NOTE: If your device does not have Python 3.X installed, download **StandalonePsychoPy2-1.90.3** (without the "**PY3**" label)
+    - **NOTE:** If your device does not have Python 3.X installed, download **StandalonePsychoPy2-1.90.3** (without the "**PY3**" label)
 
 
 3. Unpack the downloaded file, and install. If you have trouble installing, please reach out to one of the lab manager/RAs with specific error code/message.
-
-* If you do not have Python 3, you might face an error because PsychoPy_PY3 uses Python3. If you do not have Python 3.X or any Python installed in your device, refer to: https://www.python.org/downloads/
  
-* Brief explanation about file names displayed on screenshot: 
+    - Brief explanation about file names displayed on screenshot: 
+
   **Standalone:** means it runs as a separate app that comes with all the necessary/useful packages. That's why the file is 200-300MBs compared to just PsychoPy itself which is only 13MB. 
 
   **PsychoPy2_:** refers to the current version, which is PsychoPy2. PsychoPy3 is available in beta version.
@@ -47,4 +46,4 @@ File without PY3: means it uses Python 2.X version.
 
 
 ## Manual Install: 
-PsychoPy can be buggy, and if you are having trouble launching the program, you can manually install PsychoPy, and you either need pip or Anaconda in order to do so. As of now, refer to PsychoPy's official page for instructions: [http://psychopy.org/installation.html]([http://psychopy.org/installation.html])
+PsychoPy can be buggy, and if you are having trouble launching the program, you can manually install PsychoPy, and you either need pip or Anaconda in order to do so. As of now, refer to PsychoPy's official page for instructions: [http://psychopy.org/installation.html](http://psychopy.org/installation.html)
