@@ -7,9 +7,9 @@ https://drive.google.com/file/d/0B388xdH0Vxl2VUxEWVRHMzFKUlk/view
 ## Overall Layout: 
 Hardware layout comprises of three main components: 
 
-    - NetStation computer (green dotted area)
-    - PsychoPy/stimulus computer (black dotted area)
-    - Photocell/av device (orange dotted area)
+  - NetStation computer (green dotted area)
+  - PsychoPy/stimulus computer (black dotted area)
+  - Photocell/av device (orange dotted area)
 
 Screenshot below is modified version to match our current lab setting. The red letters represent core machine names and blue letters represent lab-specific device/monitors. 
 <br><br>
@@ -21,10 +21,10 @@ Original image can be found in [EGI Audio/Visual Device Technical Manual](https:
 ### 1. NetStation Computer/SkyNet (green dotted area)
 This part comprises of the main EEG tools. We have: 
 
-    - EEG sensor cap connected to the arm/holder that lifts the sensor cable 
-    - The arm/holder connects to the Net Amps 300 amplifier
-    - Net Amps 300 is connected to the NetStation computer via firewire cable 
-    - Viewsonic monitor shows the waveform from the EEG sensor cap
+  - EEG sensor cap connected to the arm/holder that lifts the sensor cable 
+  - The arm/holder connects to the Net Amps 300 amplifier
+  - Net Amps 300 is connected to the NetStation computer via firewire cable 
+  - Viewsonic monitor shows the waveform from the EEG sensor cap
 
 In the lab environment, EEG sensor cap, the arm holder, and amplifier are located inside the innermost testing room. 
 
@@ -43,21 +43,21 @@ In the lab, C-3PO and SkyNet are connected directly via ethernet cable. See belo
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/ethernetskynet.png)
 <br><br>
 
-    - Configure: Manually
-    - IP Address: 10.0.0.42
-    - Subnet Mask: 255.255.255.0
-
+  - Configure: Manually
+  - IP Address: 10.0.0.42
+  - Subnet Mask: 255.255.255.0
+<br>
 3. Now in PsychoPy computer, go to System Preferences > Network. Change as shown in screenshot: 
 
 <br><br>
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/ethernetc3po.png)
 <br><br>
 
-    - Configure: Manually
-    - IP Address: 10.0.0.43
-    - Subnet Mask: 255.255.255.0
+  - Configure: Manually
+  - IP Address: 10.0.0.43
+  - Subnet Mask: 255.255.255.0
 
-*\*\Note that IP address are different by 1 
+\*\*Note that IP address are different by 1 
 
 
 
