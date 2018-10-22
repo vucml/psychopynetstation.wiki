@@ -26,10 +26,17 @@ This part comprises of the main EEG tools. We have:
   - **Net Amps 300** is connected to the **NetStation computer** via firewire cable 
   - Monitor shows the waveform from the EEG sensor cap
 
-In the lab environment, EEG sensor cap, the arm holder, and amplifier are located inside the innermost testing room. 
+In the lab, EEG sensor cap, the arm holder, and amplifier are located in the testing room. 
 
 ### 2. PsychoPy/Stimulus Computer/C-3PO (black dotted area)
-This part basically comprises of stim computer that will run behavioral experiments using PsychoPy, which is connected to two monitors. One monitor is placed in the testing room in front of the participant, and the other is used for the experimenter. The keyboard and mouse are setup in both monitors so that both participant and experimenter can make inputs in case. 
+Key components: 
+
+  - Stim computer that will run behavioral experiments using PsychoPy. It connects to two monitors
+  - One monitor is for experimenter use
+  - The other monitor is placed in testing room for participants. Photocell is attached to this monitor. 
+  - Keyboards and mouse are connected to both of the monitors 
+
+In the lab, Acer monitor is inside the testing room. 
 
 #### Connecting via Ethernet Cable 
 There are two ways to connect NetStation computer and PsychoPy computer: 1. USB Port 2. Ethernet Cable
@@ -39,7 +46,7 @@ In the lab, C-3PO and SkyNet are connected directly via ethernet cable. See belo
 
 2. In NetStation computer, go to System Preferences > Network. If step 1 is successful, you should see 'Ethernet' connected. Then change the following (Refer to screenshot):
 
-<br>
+<br><br>
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/ethernetskynet.png)
 <br>
 
@@ -57,7 +64,7 @@ In the lab, C-3PO and SkyNet are connected directly via ethernet cable. See belo
   - IP Address: 10.0.0.43
   - Subnet Mask: 255.255.255.0
 
-\*\*Note that IP address are different by 1 
+\*\*Note that IP address above is different by 1 
 
 
 
