@@ -1,3 +1,9 @@
+EGI NetStation Manuals: 
+Audio/Visual Device Technical Manual: <br>
+https://drive.google.com/file/d/0B388xdH0Vxl2VUxEWVRHMzFKUlk/view
+
+
+
 [PsychoPy's official download page](http://psychopy.org/installation.html) has more detailed information. Otherwise, see below for summary version and to setup according to our lab configuration.
 
 ## Pre-Setup: 
