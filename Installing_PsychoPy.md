@@ -1,11 +1,10 @@
-PsychoPy is a Python-basd open source application that allows us to build experiments using its graphic interface or coding. With its graphical interface, one can build simple experiments with zero or very few custom lines of code. We can design, build, and run the whole experiment using PsychoPy. 
+[PsychoPy's official download page](http://psychopy.org/installation.html) has more detailed information. Otherwise, see below for summary version and to setup according to our lab configuration.
 
-## Installation: 
-PsychoPy's official download page has a more detailed information if you want to refer to it. Otherwise, see below for summary version and our lab setup version. 
-
-### Easy Install: 
-To download PsychoPy, go to PsychoPy GitHub page, which shows all the latest release versions 
-(https://github.com/psychopy/psychopy/releases).
+## Easy Install: 
+1. Go to PsychoPy GitHub page, which shows all the latest release versions
+'''
+https://github.com/psychopy/psychopy/releases
+'''
 See below for screenshot: 
 <br><br>
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/psychopyinstall.png)
