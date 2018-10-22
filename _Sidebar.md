@@ -7,7 +7,7 @@
   * [Ethernet](pagename)
 * [Software Setup](pagename)
   * [PsychoPy](PsychoPy)
-    * [Sound Library](PsychoPy)
+    * [Sound Library](PsychoPy_SoundLibrary)
   * [NetStation](PsychoPy)
     * [Workbench](PsychoPy)
 * [Basic Runthrough](pagename)
