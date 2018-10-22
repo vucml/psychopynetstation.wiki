@@ -13,8 +13,8 @@ The lab is currently using version 1.90.3, and refer below to get started with t
 
 
 ## Useful Resources: 
-- PsychoPy Forum: 
+- PsychoPy Forum: <br>
 https://discourse.psychopy.org
 
-- Programming in Psychology: 
+- Programming in Psychology: <br>
 http://www.djmannion.net/psych_programming/introduction.html
