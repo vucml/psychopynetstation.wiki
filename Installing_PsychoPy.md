@@ -31,7 +31,7 @@
     - **NOTE:** If your device does not have Python 3.X installed, download **StandalonePsychoPy2-1.90.3** (without the "**PY3**" label)
 
 
-3. Unpack the downloaded file, and install. If you have trouble installing, please reach out to one of the lab manager/RAs with specific error code/message.
+3. Unpack the downloaded file, and install. If you have trouble installing, see (#Troubleshooting) or please reach out to one of the lab manager/RAs with specific error code/message.
  
 ---
 #### Brief explanation about the file names in the screenshot:
@@ -49,6 +49,6 @@ PsychoPy can be buggy, and if you are having trouble launching the program, you 
 
 
 ## Troubleshooting: 
-If you installed PsychoPy as above, but does not work, first try installing both versions of PsychoPy 1.90.3 with Python 2 and Python 3. So far, we were able to circumvent any install problems with this. 
+[](#Troubleshooting)If you installed PsychoPy as above, but does not work, first try installing both versions of PsychoPy 1.90.3 with Python 2 and Python 3. So far, we were able to circumvent any install problems with this. 
 
 However, if problem persists, contact lab manager/RA or refer to: http://www.psychopy.org/troubleshooting.html
