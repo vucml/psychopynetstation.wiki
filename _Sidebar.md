@@ -1,6 +1,6 @@
 * [Home](Home)
 * [PsychoPy Setup](PsychoPy_Setup)
-  * [Installing PsychoPy](Installing_PsychoPy)
+  * [Installing PsychoPy](Installing_PsychoPy1.90.3)
   * [Installing PyNetStation](Installing_PyNetStation)
 * [Hardware Setup](pagename)
   * [Hardware Layout](pagename)
