@@ -2,7 +2,7 @@
 * [PsychoPy Setup](PsychoPy_Setup)
   * [Installing PsychoPy](Installing_PsychoPy1.90.3)
   * [Installing PyNetStation](Installing_PyNetStation)
-* [Hardware Setup](pagename)
+* [Hardware Setup](Hardware_Setup)
   * [Hardware Layout](pagename)
   * [Ethernet](pagename)
 * [Software Setup](pagename)
