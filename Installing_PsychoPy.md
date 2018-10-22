@@ -1,35 +1,35 @@
 [PsychoPy's official download page](http://psychopy.org/installation.html) has more detailed information. Otherwise, see below for summary version and to setup according to our lab configuration.
 
 ## Easy Install: 
-#### 1. Go to PsychoPy GitHub page, which shows all the latest release versions
+1. Go to PsychoPy GitHub page, which shows all the latest release versions
 
   https://github.com/psychopy/psychopy/releases
 
-#### 2. Search for version 1.90.3. Because beta 3 is currently being released, you might have to scroll down to next page to find 1.90.3. Sample screenshot is below: 
+2. Search for version 1.90.3. Because beta 3 is currently being released, you might have to scroll down to next page to find 1.90.3. Sample screenshot is below: 
 <br><br>
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/psychopyinstall.png)
 <br><br>
   * For Mac users, choose: 
+```
     **StandalonePsychoPy2_PY3-1.90.3-MacOS.dmg**
-
+```
   * For Windows users, choose: 
+```
     **StandalonePsychoPy2_PY3-1.90.3-win32.exe**
-
-  * NOTE: If your device does not have Python 3.X installed, download **StandalonePsychoPy2** without **PY3** mark
-
-We want to get the standalone version of PsychoPy, which means it comes with all the other necessary/important packages. With this standalone version, we can solely use PsychoPy to build and complete a whole experiment. 
+```
+  * NOTE: If your device does not have Python 3.X installed, download **StandalonePsychoPy2-1.90.3** without the **PY3** label
 
 3. Unpack the downloaded file, and follow the instructions. If you have trouble installing, please reach out to one of the lab manager/RAs with specific error code/message.
 
 * If you do not have Python 3, you might face an error because PsychoPy_PY3 uses Python3. If you do not have Python 3.X or any Python installed in your device, refer to: https://www.python.org/downloads/
  
 * Brief explanation about file names displayed on screenshot: 
-Standalone: means it runs as a separate app that comes with all the other useful packages. That's why the file is 200-300MBs compared to just PsychoPy itself which is only 13MB. 
+  **Standalone:** means it runs as a separate app that comes with all the necessary/useful packages. That's why the file is 200-300MBs compared to just PsychoPy itself which is only 13MB. 
 
-PsychoPy2_: refers to the current version, which is PsychoPy2. PsychoPy3 is available in beta version.
+  **PsychoPy2_:** refers to the current version, which is PsychoPy2. PsychoPy3 is available in beta version.
 
-PY3: means it uses Python 3.X version, if you have Python 3.X installed in your device. Mac devices have Python 2.7 built-in. If you are having errors downloading, download Python 2 version to see if it works. 
+  **PY3:** means it uses Python 3.X version, if you have Python 3.X installed in your device. Mac devices have Python 2.7 built-in. If you are having errors downloading, download Python 2 version to see if it works. 
 File without PY3: means it uses Python 2.X version. 
 
-### Manual Install: 
-PsychoPy can be buggy, and if you are having trouble launching the program, you can manually install PsychoPy, and you either need pip or Anaconda. As of now, refer to PsychoPy's official page for instructions: [http://psychopy.org/installation.html]([http://psychopy.org/installation.html])
+## Manual Install: 
+PsychoPy can be buggy, and if you are having trouble launching the program, you can manually install PsychoPy, and you either need pip or Anaconda in order to do so. As of now, refer to PsychoPy's official page for instructions: [http://psychopy.org/installation.html]([http://psychopy.org/installation.html])
