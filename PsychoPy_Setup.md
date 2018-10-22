@@ -12,7 +12,9 @@ The lab is currently using version 1.90.3, and refer below to get started with t
   * [[Installing PyNetStation|Installing_PyNetStation]] 
 
 
-## Resources: 
-- PsychoPy Forum: https://discourse.psychopy.org
+## Useful Resources: 
+- PsychoPy Forum: 
+https://discourse.psychopy.org
 
-- Programming in Psychology: http://www.djmannion.net/psych_programming/introduction.html
+- Programming in Psychology: 
+http://www.djmannion.net/psych_programming/introduction.html
