@@ -6,7 +6,7 @@
     
     **A.** For Mac users, use spotlight to search for 'terminal'
 
-    **A2.** For Windows users, open command prompt via Start>>Program Files>>Accessories>>Command Prompt
+           For Windows users, open command prompt via Start>>Program Files>>Accessories>>Command Prompt
 
     **B.** Once terminal is open, type: `python3`. If you have Python 3, the terminal will open Python with the installed version (ie. Python 3.5.2) and will be prompt with >> sign, waiting for your input. 
 
