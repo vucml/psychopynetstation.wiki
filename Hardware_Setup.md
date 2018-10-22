@@ -33,7 +33,7 @@ In the lab, EEG sensor cap, the arm holder, and amplifier are located in the tes
 ### 2. PsychoPy/Stimulus Computer/C-3PO (black dotted area)
 Key components: 
 
-  - Stim computer that will run behavioral experiments using PsychoPy. It connects to two monitors
+  - **Stim computer** that will run behavioral experiments using PsychoPy. It connects to two monitors
   - One monitor is for experimenter use
   - The other monitor is placed in testing room for participants. Photocell is attached to this monitor. 
   - Keyboards and mouse are connected to both of the monitors 
@@ -41,7 +41,11 @@ Key components:
 In the lab, Acer monitor is inside the testing room. 
 
 #### Connecting via Ethernet Cable 
-There are two ways to connect NetStation computer and PsychoPy computer: 1. USB Port 2. Ethernet Cable
+There are two ways to connect NetStation computer and PsychoPy computer: 
+
+  1. USB Port 
+  2. Ethernet Cable
+
 In the lab, C-3PO and SkyNet are connected directly via ethernet cable. See below for ethernet setup. 
 
 1. Connect the two computers with ethernet cable directly (Not to router) 
