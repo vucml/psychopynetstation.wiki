@@ -1,6 +1,6 @@
 [PsychoPy's official download page](http://psychopy.org/installation.html) has more detailed information. Otherwise, see below for summary version and to setup according to our lab configuration.
 
-## Pre Setup Install: 
+## Pre-Setup: 
 
 1. First check if you have Python 3.X installed on your device.
     
@@ -26,16 +26,16 @@
 <br><br>
     - For Mac users, choose: 
 >**StandalonePsychoPy2_PY3-1.90.3-MacOS.dmg**
-
+<br>
     - For Windows users, choose: 
 >**StandalonePsychoPy2_PY3-1.90.3-win32.exe**
-
+<br>
     - **NOTE:** If your device does not have Python 3.X installed, download **StandalonePsychoPy2-1.90.3** (without the "**PY3**" label)
 
 
 3. Unpack the downloaded file, and install. If you have trouble installing, please reach out to one of the lab manager/RAs with specific error code/message.
  
-    - Brief explanation about file names displayed on screenshot: 
+~~~~~ Brief explanation about file names displayed on screenshot ~~~~
 
   **Standalone:** means it runs as a separate app that comes with all the necessary/useful packages. That's why the file is 200-300MBs compared to just PsychoPy itself which is only 13MB. 
 
