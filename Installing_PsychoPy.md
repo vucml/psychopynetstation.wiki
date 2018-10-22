@@ -2,23 +2,24 @@
 
 ## Easy Install: 
 1. Go to PsychoPy GitHub page, which shows all the latest release versions
-```
-https://github.com/psychopy/psychopy/releases
-```
 
-See below for screenshot: 
+https://github.com/psychopy/psychopy/releases
+
+2. Search for version 1.90.3. Because beta 3 is currently being released, you might have to scroll down to next page to find 1.90.3. Sample screenshot is below: 
 <br><br>
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/psychopyinstall.png)
 <br><br>
-We want to get the standalone version of PsychoPy, which means it comes with all the other necessary/important packages that would help us code the experiment. This way, we could just use PsychoPy's interface alone to build and complete a whole experiment. 
+  * For Mac users, choose: 
+    **StandalonePsychoPy2_PY3-1.90.3-MacOS.dmg**
 
-* For Mac users, choose: 
-**StandalonePsychoPy2_PY3-1.90.3-MacOS.dmg**
+  * For Windows users, choose: 
+    **StandalonePsychoPy2_PY3-1.90.3-win32.exe**
 
-* For Windows users, choose: 
-**StandalonePsychoPy2_PY3-1.90.3-win32.exe**
+  * NOTE: If your device does not have Python 3.X installed, download **StandalonePsychoPy2** without **PY3** mark
 
-Unpack the downloaded file, and follow the instructions. If you have trouble installing, please reach out to one of the lab manager/RAs with specific error code/message.
+We want to get the standalone version of PsychoPy, which means it comes with all the other necessary/important packages. With this standalone version, we can solely use PsychoPy to build and complete a whole experiment. 
+
+3. Unpack the downloaded file, and follow the instructions. If you have trouble installing, please reach out to one of the lab manager/RAs with specific error code/message.
 
 * If you do not have Python 3, you might face an error because PsychoPy_PY3 uses Python3. If you do not have Python 3.X or any Python installed in your device, refer to: https://www.python.org/downloads/
  
