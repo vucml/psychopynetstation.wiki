@@ -1,7 +1,7 @@
 * [Home](Home)
 * [PsychoPy Setup](PsychoPy_Setup)
   * [Installing PsychoPy](Installing_PsychoPy)
-  * [Installing EGI PyNetStation module](EGI_PyNetStation)
+  * [Installing PyNetStation](Installing_PyNetStation)
 * [Hardware Setup](pagename)
   * [Hardware Layout](pagename)
   * [Ethernet](pagename)
