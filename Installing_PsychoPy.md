@@ -1,11 +1,11 @@
 [PsychoPy's official download page](http://psychopy.org/installation.html) has more detailed information. Otherwise, see below for summary version and to setup according to our lab configuration.
 
 ## Easy Install: 
-1. Go to PsychoPy GitHub page, which shows all the latest release versions
+### 1. Go to PsychoPy GitHub page, which shows all the latest release versions
 
-https://github.com/psychopy/psychopy/releases
+  https://github.com/psychopy/psychopy/releases
 
-2. Search for version 1.90.3. Because beta 3 is currently being released, you might have to scroll down to next page to find 1.90.3. Sample screenshot is below: 
+### 2. Search for version 1.90.3. Because beta 3 is currently being released, you might have to scroll down to next page to find 1.90.3. Sample screenshot is below: 
 <br><br>
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/psychopyinstall.png)
 <br><br>
