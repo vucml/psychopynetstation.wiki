@@ -3,11 +3,13 @@
 ## Easy Install: 
 
 1. First check if you have Python 3.X installed on your device.
-  * For Mac users, use spotlight to search for 'terminal'
+    * For Mac users, use spotlight to search for 'terminal'
 
-  * For Windows users, open command prompt via Start>>Program Files>>Accessories>>Command Prompt
+    * For Windows users, open command prompt via Start>>Program Files>>Accessories>>Command Prompt
 
-  * Once terminal is open, type: `python3`. 
+    * Once terminal is open, type: `python3`. If you have Python 3, the terminal will open Python and 
+
+
 
 
 2. Go to PsychoPy GitHub page, which shows all the latest release versions
