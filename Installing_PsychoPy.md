@@ -1,6 +1,6 @@
 [PsychoPy's official download page](http://psychopy.org/installation.html) has more detailed information. Otherwise, see below for summary version and to setup according to our lab configuration.
 
-## Easy Install: 
+## Pre Setup Install: 
 
 1. First check if you have Python 3.X installed on your device.
     
@@ -10,8 +10,10 @@
 
     **B.** Once terminal is open, type: `python3`. If you have Python 3, the terminal will open Python with the installed version (ie. Python 3.5.2) and will be prompt with >> sign, waiting for your input. 
 
+    **C.** If you don't have Python 3 installed, you have the option of installing Python 3, or proceeding with the built-in (Python 2.7 for Macs). For Windows users, you will have to download Python. You can download Python here: https://www.python.org/downloads/
 
-
+    
+## Easy Install: 
 
 2. Go to PsychoPy GitHub page, which shows all the latest release versions
 
