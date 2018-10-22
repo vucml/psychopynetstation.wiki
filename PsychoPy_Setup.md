@@ -10,3 +10,9 @@ Some advantages of using PsychoPy are...
 The lab is currently using version 1.90.3, and refer below to get started with the process!
   * [[Installing PsychoPy|Installing_PsychoPy1.90.3]] 
   * [[Installing PyNetStation|Installing_PyNetStation]] 
+
+
+## Resources: 
+- PsychoPy Forum: https://discourse.psychopy.org
+
+- Programming in Psychology: http://www.djmannion.net/psych_programming/introduction.html
