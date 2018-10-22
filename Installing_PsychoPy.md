@@ -31,7 +31,7 @@
     - **NOTE:** If your device does not have Python 3.X installed, download **StandalonePsychoPy2-1.90.3** (without the "**PY3**" label)
 
 
-3. Unpack the downloaded file, and install. If you have trouble installing, see (#troubleshooting) or please reach out to one of the lab manager/RAs with specific error code/message.
+3. Unpack the downloaded file, and install. If you have trouble installing, see bottom or please reach out to one of the lab manager/RAs with specific error code/message.
  
 ----
 #### Brief explanation about the file names in the screenshot:
@@ -42,6 +42,7 @@
 
   **PY3:** means it uses Python 3.X version, if you have Python 3.X installed in your device. Mac devices have Python 2.7 built-in. If you are having errors downloading, download Python 2 version to see if it works. 
 File without PY3: means it uses Python 2.X version. 
+<br>
 ----
 
 ## Manual Install: 
@@ -49,6 +50,6 @@ PsychoPy can be buggy, and if you are having trouble launching the program, you 
 
 
 ## Troubleshooting: 
-[](#troubleshooting)If you installed PsychoPy as above, but does not work, first try installing both versions of PsychoPy 1.90.3 with Python 2 and Python 3. So far, we were able to circumvent any install problems with this. 
+If you installed PsychoPy as above, but does not work, first try installing both versions of PsychoPy 1.90.3 with Python 2 and Python 3. So far, we were able to circumvent any install problems with this. 
 
 However, if problem persists, contact lab manager/RA or refer to: http://www.psychopy.org/troubleshooting.html
