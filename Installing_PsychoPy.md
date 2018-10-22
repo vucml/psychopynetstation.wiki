@@ -4,11 +4,11 @@
 
 1. First check if you have Python 3.X installed on your device.
     
-      **a.** For Mac users, use spotlight to search for 'terminal'
+    **A.** For Mac users, use spotlight to search for 'terminal'
 
-      **b.** For Windows users, open command prompt via Start>>Program Files>>Accessories>>Command Prompt
+    **A2.** For Windows users, open command prompt via Start>>Program Files>>Accessories>>Command Prompt
 
-      **c.** Once terminal is open, type: `python3`. If you have Python 3, the terminal will open Python with the installed version (ie. Python 3.5.2) and will be prompt with >> sign, waiting for your input. 
+    **B.** Once terminal is open, type: `python3`. If you have Python 3, the terminal will open Python with the installed version (ie. Python 3.5.2) and will be prompt with >> sign, waiting for your input. 
 
 
 
