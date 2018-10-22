@@ -16,5 +16,5 @@
 
 * [Trouble Shooting](pagename)
   * [PsychoPy Sound](pagename)
-  * [NetStation DIN/Photocell](pagename)
+* [Photocell and DIN](Photocell_DIN)
   * [NetStation Sending Events](pagename)
