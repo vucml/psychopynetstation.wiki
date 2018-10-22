@@ -10,13 +10,11 @@
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/psychopyinstall.png)
 <br><br>
   * For Mac users, choose: 
-```
-    **StandalonePsychoPy2_PY3-1.90.3-MacOS.dmg**
-```
+>**StandalonePsychoPy2_PY3-1.90.3-MacOS.dmg**
+
   * For Windows users, choose: 
-```
-    **StandalonePsychoPy2_PY3-1.90.3-win32.exe**
-```
+>**StandalonePsychoPy2_PY3-1.90.3-win32.exe**
+
   * NOTE: If your device does not have Python 3.X installed, download **StandalonePsychoPy2-1.90.3** without the **PY3** label
 
 3. Unpack the downloaded file, and follow the instructions. If you have trouble installing, please reach out to one of the lab manager/RAs with specific error code/message.
