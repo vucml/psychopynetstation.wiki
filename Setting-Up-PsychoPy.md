@@ -10,7 +10,7 @@ PsychoPy 3 is available in beta version, which also implies it could be unstable
 <br>
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/psychopyinstall.png)
 <br>
-We want to get the standalone version of PxsychoPy, which means it comes with all the other necessary/important packages that would help us code the experiment. This way, we could just use PsychoPy's interface alone to build and complete a whole experiment. 
+We want to get the standalone version of PsychoPy, which means it comes with all the other necessary/important packages that would help us code the experiment. This way, we could just use PsychoPy's interface alone to build and complete a whole experiment. 
 
 * For Mac users, choose: 
 **StandalonePsychoPy2_PY3-1.90.3-MacOS.dmg**
@@ -26,6 +26,7 @@ Unpack the downloaded file, and follow the instructions. If you have trouble ins
 Standalone: means it runs as a separate app that comes with all the other useful packages. That's why the file is 200-300MBs compared to just PsychoPy itself which is only 13MB. 
 
 PsychoPy2_: refers to the current version, which is PsychoPy2. PsychoPy3 is available in beta version.
+
 PY3: means it uses Python 3.X version, if you have Python 3.X installed in your device. Mac devices have Python 2.7 built-in. If you are having errors downloading, download Python 2 version to see if it works. 
 File without PY3: means it uses Python 2.X version. 
 
