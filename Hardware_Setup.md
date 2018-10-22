@@ -46,7 +46,6 @@ In the lab, C-3PO and SkyNet are connected directly via ethernet cable. See belo
 
 2. In NetStation computer, go to System Preferences > Network. If step 1 is successful, you should see 'Ethernet' connected. Then change the following (Refer to screenshot):
 
-<br><br>
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/ethernetskynet.png)
 <br>
 
@@ -56,7 +55,6 @@ In the lab, C-3PO and SkyNet are connected directly via ethernet cable. See belo
 <br>
 3. Now in PsychoPy computer, go to System Preferences > Network. Change as shown in screenshot: 
 
-<br>
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/ethernetc3po.png)
 <br>
 
@@ -64,7 +62,7 @@ In the lab, C-3PO and SkyNet are connected directly via ethernet cable. See belo
   - IP Address: 10.0.0.43
   - Subnet Mask: 255.255.255.0
 
-\*\*Note that IP address above is different by 1 
+\*\*Note that IP address above is different by 1. Also, make sure Firewalls are off in both computers. 
 
 
 
