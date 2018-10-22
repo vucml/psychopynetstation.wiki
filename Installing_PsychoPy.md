@@ -42,8 +42,7 @@
 
   **PY3:** means it uses Python 3.X version, if you have Python 3.X installed in your device. Mac devices have Python 2.7 built-in. If you are having errors downloading, download Python 2 version to see if it works. 
 File without PY3: means it uses Python 2.X version. 
-<br>
-----
+
 
 ## Manual Install: 
 PsychoPy can be buggy, and if you are having trouble launching the program, you can manually install PsychoPy, and you either need pip or Anaconda in order to do so. As of now, refer to PsychoPy's official page for instructions: [http://psychopy.org/installation.html](http://psychopy.org/installation.html)
