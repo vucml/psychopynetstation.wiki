@@ -2,9 +2,10 @@
 
 ## Easy Install: 
 1. Go to PsychoPy GitHub page, which shows all the latest release versions
-'''
+```
 https://github.com/psychopy/psychopy/releases
-'''
+```
+
 See below for screenshot: 
 <br><br>
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/psychopyinstall.png)
