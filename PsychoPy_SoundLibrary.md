@@ -2,9 +2,9 @@
 
 Sound seems to be a developing area in PsychoPy. PsychoPy provides three build in audio-libraries: 
 
-  - **sounddevice:** 
-  - **pyo:**
-  - **pygame:**
+  - sounddevice
+  - pyo
+  - pygame
 
 You can see your PsychoPy sound library setting in Preferences. In the sound library section, each is listed in '' with the order of preference. The lab computer currently uses 'pygame' to play sounds in PsychoPy. 'pyo' and 'sounddevice' do not seem to work. The differences in these sound libraries are that 'pyo' and 'sounddevice' have better timing accuracy but seem to be unstable, while 'pygame', which is the oldest system performs most stably. 
 
