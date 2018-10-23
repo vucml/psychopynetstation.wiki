@@ -17,3 +17,7 @@
 * [Photocell and DIN](Photocell_DIN)
 * [NetStation Manuals](NetStation_Manuals)
 * [PyNetStation Sending Events](PyNetStation_Sending_Events)
+* [EEG]()
+  * [Preparation]()
+  * [Applying the Cap]()
+  * [Disinfecting]()
