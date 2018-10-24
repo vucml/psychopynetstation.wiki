@@ -1,6 +1,11 @@
 ### Equipments:
 cap, 1 electrolyte bucket, KCl powder, Baby Shampoo, measuring tape, pipettes, red marker, towels 
 
+
+## Overview 
+![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/eeg_overview2.png)
+
+
 ## Screening Subjects 
 
 Make sure the subject only used shampoo and ideally has no makeup. Do not apply on wet hair. 
