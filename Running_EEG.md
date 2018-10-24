@@ -1,6 +1,6 @@
 The lab uses cap model **HydroCel Geodesic Sensor Net (GSN)**. This section will run you through how to clean and apply the sensor cap. All the screenshots/images are based on [Geodesic Sensor Net Manual](https://f-origin.hypotheses.org/wp-content/blogs.dir/2484/files/2015/05/geodesic-sensor-net.pdf). 
 
-Below is an overview of the components of the HydroCel GSN. 
+Below shows each part name for HydroCel GSN. 
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/eeg_overview1.png)
 
 
