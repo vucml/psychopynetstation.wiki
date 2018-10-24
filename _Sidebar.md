@@ -19,6 +19,6 @@
 * [PyNetStation Sending Events](PyNetStation_Sending_Events)
 * [Running EEG](Running_EEG)
   * [Preparation](Preparation)
-  * [Running Exp](Running_Exp)
+  * [NetStation & Impedance Check](NetStation_and_Impedance_Check)
   * [Removing & Disinfecting](Removing_and_Disinfecting)
 * [ERP Derivation](ERP_Derivation)
