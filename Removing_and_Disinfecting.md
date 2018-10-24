@@ -22,16 +22,20 @@ If you already have disinfectant, you may skip this. Disinfectant is good for **
 
   1. Fill the **rinsing bucket** half full
   2. Rinse the net sensors in warm tap water (water can be turned on while rinsing) 
+
     - **CAUTION:** lab sink water temperature sometimes vary. Make sure it is warm 
+
   3. Agitate the net for 10-20 sec
   4. Throw out water 
   5. Repeat step #1-4 for total 4 times (You can have timer set)
   6. Gently pat the sensor with towel to remove excess water 
   7. Dip the cap sensors, pipettes, or any used equipments in disinfectant for 10 min (set timer)
   8. For first 2-3 minutes, agitate the sensor. Let sensor sit for 7 minutes
+
     - **CAUTION:** Sensor should not be in disinfectant for more than 10 min 
+
   9. Rinse any other equipments with water
   10. For sensor, repeat step #1-4 for total 3 times again 
-  11. Repeat step #1-4 using distilled warm water (use water jug) 
+  11. Repeat step #1-4 using **distilled warm water** (use water jug) 
   12. Gently pat the sensor with towel to remove excess water 
   13. Store the cap by hanging it on the wall so that connector is placed higher than the sensors
