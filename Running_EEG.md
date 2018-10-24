@@ -4,28 +4,23 @@ Below is an overview of the components of the HydroCel GSN.
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/eeg_overview1.png)
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/eeg_overview2.png)
 
-
-### Quick Videos: 
-Overview/Refresher video (3min): <br>
-https://www.egi.com/knowledge-center/net-application/707-net-application-refresher-video
-
-Head measurement (3min): <br>
-https://www.egi.com/knowledge-center/net-application/245-membership-head-measurement
-
-Cap application (6min): <br>
-https://www.egi.com/knowledge-center/net-application/243-membership-128-channel-net-application
-
-Net Removal (1min): <br>
-https://www.egi.com/knowledge-center/net-application/297-membership-net-removal-video
-
-Net disinfection (3min): <br>
-https://www.egi.com/knowledge-center/net-application/296-membership-net-disinfection-video
-
-
-Related Manual: <br>
+Sensor Net Manual: <br>
 https://f-origin.hypotheses.org/wp-content/blogs.dir/2484/files/2015/05/geodesic-sensor-net.pdf
 
-### Step-by-Step Detail with Images
+
+## Quick Videos: 
+[Overview/Refresher video](https://www.egi.com/knowledge-center/net-application/707-net-application-refresher-video) (3min)
+
+[Head measurement](https://www.egi.com/knowledge-center/net-application/245-membership-head-measurement) (3min)
+
+[Cap application](https://www.egi.com/knowledge-center/net-application/243-membership-128-channel-net-application) (6min)
+
+[Net removal](https://www.egi.com/knowledge-center/net-application/297-membership-net-removal-video) (1min)
+
+[Net disinfection](https://www.egi.com/knowledge-center/net-application/296-membership-net-disinfection-video) (3min)
+
+
+## Step-by-Step Detail with Images
   - [Preparation](Preparation)
   - [Running_Exp](Running_Exp)
   - [Removing & Disinfecting](Removing_and_Disinfecting)
