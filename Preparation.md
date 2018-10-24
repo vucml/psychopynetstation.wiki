@@ -1,5 +1,5 @@
 ### Equipments:
-cap, 3 buckets (1 electrolyte bucket, 1 disinfectant bucket, 1 general), measuring tape, pipettes, red marker, towels 
+cap, 1 electrolyte bucket, KCl, Baby Shampoo, measuring tape, pipettes, red marker, towels 
 
 ## Screening Subjects 
 
@@ -33,7 +33,7 @@ If you do not know what size cap to use, see #3. [Head Measurement](#headmeasure
     - Cap size follows as below: 
       - small: 54-56cm 
       - medium: 56-58cm
-      - large: more than 58cm
+      - large: more than 58cm<br>
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/preparation_headcircumference.png)
 
   2. **Vertex point:** is the intersection of:
@@ -49,7 +49,7 @@ If you do not know what size cap to use, see #3. [Head Measurement](#headmeasure
   2. After 5 min of soaking, lift cap sensor and gently shake few times to remove excess electrolytes 
   3. Stand in front of subject
   4. Have subject hold the connector part of the cap 
-  5. Place both your hands **underneath** the face straps. Hook your little fingers to lowest band at back of the cap. See below. 
+  5. Place both your hands **underneath** the face straps. Hook your little fingers to lowest band at back of the cap. See below. <br>
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/preparation_handposition.png)
   6. Tell the subject to close his/her eyes 
   7. Stretch just a LITTLE to create a circle, and apply it gently straight down to the subject 
@@ -58,9 +58,9 @@ If you do not know what size cap to use, see #3. [Head Measurement](#headmeasure
 
  
 ## 5. Initial Adjustment
-Now that cap is roughly sitting, it's time to adjust electrodes individually. 
+Now that cap is roughly sitting, it's time to adjust it. 
 
-### 3 straps: 
+**3 Color straps:**<br>
 **Blue bead = chin strap / red bead = eye strap / white bead = below ear strap**
   
   1. Most importantly, make sure vertex point aligns with the colored reference electrode 
@@ -73,5 +73,5 @@ Now that cap is roughly sitting, it's time to adjust electrodes individually.
   4. Upturn any tilted sensors, and place them perpendicular to scalp
   5. Go over individual electrodes to check they are in contact with scalp/skin  
 
-
-## Connect Cap to Amplifier 
+<br>
+### All screenshots are from EGI manual
