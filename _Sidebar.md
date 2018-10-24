@@ -20,5 +20,5 @@
 * [Running EEG](Running_EEG)
   * [Preparation](Preparation)
   * [Running Exp](Running_Exp)
-  * [Cleaning](Cleaning)
+  * [Removing & Disinfecting](Removing_and_Disinfecting)
 * [ERP Derivation](ERP_Derivation)
