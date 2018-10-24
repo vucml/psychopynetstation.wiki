@@ -26,7 +26,7 @@ Make sure the subject only used shampoo and ideally has no makeup. Do not apply 
 ## 2. Soak the Cap
 If you do not know what size cap to use, see #3. [Head Measurement](#headmeasurement) below 
   1. Soak sensor of the cap in electrolyte for 5 minutes to soak the sponges (Use timer)<br>
-    - **WARNING:** Make sure the liquid does not flow down to connector part 
+    - **CAUTION:** Make sure the liquid does not flow down to connector part 
   2. For first few seconds, gently shake/agitate the cap sensors
 
 
@@ -34,7 +34,7 @@ If you do not know what size cap to use, see #3. [Head Measurement](#headmeasure
 
 <a name="#headmeasurement"></a>Here, we measure head size to identify proper size of cap and determine vertex point. Ask the subject to use his/her index finger to secure one end of the tape. Using measuring tape, measure the following: 
 
-  1. **Head circumference:** is largest part of the head. Generally from glabella (brow ridge) to 2.5cm above the inion (bump on back of the skull) 
+  1. **Head circumference:** is largest part of the head. Generally from glabella (brow ridge) to 2.5cm above the inion (bump on back of the skull) <br>
     - Cap size follows as below: 
       - small: 54-56cm 
       - medium: 56-58cm
