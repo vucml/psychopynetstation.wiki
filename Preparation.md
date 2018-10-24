@@ -74,5 +74,4 @@ Now that cap is roughly sitting, it's time to adjust it.
   5. Go over individual electrodes to check they are in contact with scalp/skin  
 
 <br>
-
-### All screenshots are from EGI manual
+-- All screenshots are from EGI manual
