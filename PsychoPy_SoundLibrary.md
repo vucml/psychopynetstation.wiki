@@ -10,7 +10,7 @@ You can see your PsychoPy sound library setting in Preferences. In the sound lib
 
 In general, it's nice to figure out what the problem is with the sound by running a sound demo file to check whether sound works at all. To do so, go to coder view > demo > stimuliSound.py. This file should play few sounds, and if there is an error, see below:  
 
-Currently known problems could be:
+Currently known problems are:
 
   - PsychoPy abruptly quits out when playing sound
   - Code runs but sound is not played 
