@@ -3,9 +3,6 @@ The lab uses cap model **HydroCel Geodesic Sensor Net (GSN)**. This section will
 Below is an overview of the components of the HydroCel GSN. 
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/eeg_overview1.png)
 
-**Sensor Net Manual:** <br>
-https://f-origin.hypotheses.org/wp-content/blogs.dir/2484/files/2015/05/geodesic-sensor-net.pdf
-
 
 ## Quick Videos: 
 [Overview/Refresher video](https://www.egi.com/knowledge-center/net-application/707-net-application-refresher-video) (3min)
