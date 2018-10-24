@@ -1,5 +1,5 @@
 ### Equipments:
-cap, 1 electrolyte bucket, KCl, Baby Shampoo, measuring tape, pipettes, red marker, towels 
+cap, 1 electrolyte bucket, KCl powder, Baby Shampoo, measuring tape, pipettes, red marker, towels 
 
 ## Screening Subjects 
 
@@ -11,18 +11,18 @@ Make sure the subject only used shampoo and ideally has no makeup. Do not apply 
 
 ## 1. Prepare Electrolyte Formulation
 
-  1. Prepare **Electrolyte bucket**
-  2. Using teaspoon labeled 'potassium chloride', put 1 full scoop (10cc) of potassium chloride (KCl) powder in bucket 
-  3. Refer to label on bucket, and add 1 liter of distilled warm water (Using water jug to pour half hot, half cold water) (no hotter than 37C)
-  4. Using teaspoon labeled 'shampoo', put 1 full scoop (5cc) of Johnson's Baby Shampoo in bucket 
+  1. Prepare **electrolyte bucket**
+  2. Using teaspoon labeled 'potassium chloride', put 1 full scoop (10cc) of **potassium chloride (KCl) powder** in bucket 
+  3. Refer to side mark on bucket, and add 1 liter of **distilled warm water** (Using water jug to pour half hot, half cold water) (no hotter than 37C)
+  4. Using teaspoon labeled 'shampoo', put 1 full scoop (5cc) of **Johnson's Baby Shampoo** in bucket 
   5. Stir until KCl is completely dissolved
   
 
 ## 2. Soak the Cap
 If you do not know what size cap to use, see #3. [Head Measurement](#headmeasurement) below 
-  1. Soak sensor of the cap in electrolyte for 5 minutes to soak the sponges (Use timer)
-  2. WARNING: Make sure the liquid does not flow down to connector part 
-  3. For first few seconds, gently shake the cap sensors to encouraging soaking
+  1. Soak sensor of the cap in electrolyte for 5 minutes to soak the sponges (Use timer)<br>
+    - **WARNING:** Make sure the liquid does not flow down to connector part 
+  2. For first few seconds, gently shake/agitate the cap sensors
 
 
 ## 3. Head Measurement 
@@ -46,7 +46,7 @@ If you do not know what size cap to use, see #3. [Head Measurement](#headmeasure
 ## 4. Capplication
 
   1. Drape a towel over subject's shoulder, and give extra towel to subject 
-  2. After 5 min of soaking, lift cap sensor and gently shake few times to remove excess electrolytes 
+  2. After **5 min** of soaking, lift cap sensor and gently shake few times to remove excess electrolytes 
   3. Stand in front of subject
   4. Have subject hold the connector part of the cap 
   5. Place both your hands **underneath** the face straps. Hook your little fingers to lowest band at back of the cap. See below. <br>
@@ -63,7 +63,7 @@ Now that cap is roughly sitting, it's time to adjust it.
 **3 Color straps:**<br>
 **Blue bead = chin strap / red bead = eye strap / white bead = below ear strap**
   
-  1. Most importantly, make sure vertex point aligns with the colored reference electrode 
+  1. Most importantly, **make sure vertex point aligns with the colored reference electrode** 
   2. Same for nasion electrode in the front 
   3. Tighten chin straps after every adjustment 
   4. Make sure both ears are protruding in the cutout area
@@ -74,4 +74,5 @@ Now that cap is roughly sitting, it's time to adjust it.
   5. Go over individual electrodes to check they are in contact with scalp/skin  
 
 <br>
+
 ### All screenshots are from EGI manual
