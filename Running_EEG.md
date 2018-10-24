@@ -18,5 +18,5 @@ Below shows each part name for HydroCel GSN.
 
 ## Step-by-Step Detail with Images
   - [Preparation](Preparation)
-  - [Running_Exp](Running_Exp)
+  - [NetStation & Impedance Check](NetStation_and_Impedance_Check)
   - [Removing & Disinfecting](Removing_and_Disinfecting)
