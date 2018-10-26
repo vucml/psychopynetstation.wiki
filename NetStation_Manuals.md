@@ -1,5 +1,3 @@
-## EGI NetStation Manuals: 
-
 Audio/Visual Device Technical Manual: <br>
 https://drive.google.com/file/d/0B388xdH0Vxl2VUxEWVRHMzFKUlk/view
 
