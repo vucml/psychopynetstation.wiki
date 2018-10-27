@@ -40,6 +40,7 @@ ns.disconnect
 
 <br>
 <a name=ns.sendevent></a>
+
 ### From egi.simply:
 ```
 def send_event(self, key, timestamp=None, label=None, description=None, table=None, pad=False):
