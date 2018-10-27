@@ -1,15 +1,15 @@
-Using [PsychoPy](http://www.psychopy.org/), which is a Python-based open source application with graphic interface, one can build experiments with minimal lines of code. In addition, its standalone version comes with [egi module](http://www.psychopy.org/api/hardware/egi.html) that helps establish connection with EGI NetStation, which is a software for running EEG. With the egi module in PsychoPy, thi 
 
 
-## Using PsychoPy and PyNetstation module to connect with EGI NetStation <br> 
-(Example code from cfv-egi.py)
+## Using PyNetstation module to connect with EGI NetStation
+Below summarizes the core lines/components from [PyNetstation module](http://www.psychopy.org/api/hardware/egi.html). Components primarily comprises of: 
+  - Initializing, connecting to NetStation 
+  - Trigger send event code 
+  - Disconnecting 
 
-Summary of egi.simple commands with example codes from cfv file: 
-<br>
+It is referred several times throughout the module description, but it is best to use ns.sync() prior to any send_event codes. 
 
-### Importing and connecting to NetStation: 
+### Initializing and connecting to NetStation 
 ```
-# Setup for NetStation
 import egi.simple as egi
 ms_localtime = egi.ms_localtime # gives local time in ms 
 ns = egi.Netstation() 
@@ -18,34 +18,28 @@ ns.BeginSession()
 ns.sync # Syncs the time between two machines 
 ns.StartRecording()
 ```
-<br>
 
-### Sending events: 
+
+### Sending events
 Insert the code below (sync and send_event) whenever you want to send signal to NetStation. <br>
 Note in ns.send_event, 'key', 'label', and 'description' must be in string format. <br>
-`logging.data` is solely for saving logs in testing machine. <br>
-See at end to see details of ns.send_event. 
+See at end to see details of [ns.send_event](#ns.sendevent). 
 
 ```
-# send to netstation
-    ns.sync
-    logging.data('Practice ' + str(ms_localtime()) + 'end of trial ' + str(trialnum) + ' | total frame duration: ' + str(frameN) + ' | correct? ' + str(key_resp_5.corr))
-    ns.send_event(key='evt_', label="Practice", timestamp=egi.ms_localtime(), description="Any additional info in string", table={'Try#' : trialnum, 'resp' : key_resp_5.keys, 'corr' : key_resp_5.corr, 'ReaT' : key_resp_5.rt, 'durr' : frameN}, pad=False)
+ns.sync
+ns.send_event(key='event key in 4 letter strings', label="Practice", timestamp=egi.ms_localtime(), description="Any additional info in string", table={'Try#' : trialnum, 'resp' : var1, 'corr' : var2, 'ReaT' : var3, 'durr' : var4}, pad=False)
 ```
-<br>
 
-### Ending session and disconnecting: 
+### Disconnecting
 
 ```
 ns.StopRecording()
-
 #ns.EndSession() # this quits out netstation so commented out
-
 ns.disconnect
 ```
 
 <br>
-
+<a name=ns.sendevent></a>
 ### From egi.simply:
 ```
 def send_event(self, key, timestamp=None, label=None, description=None, table=None, pad=False):
