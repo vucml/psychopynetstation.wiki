@@ -23,7 +23,8 @@ Note that the core components of reading EEG involve source, display, and record
 
 ## Configuring
 
-### 1. Open NetStation. Navigate: Customization > Acquisition Setup, which will open a blank new setup page
+### 1. Open NetStation. Navigate: Customization > Acquisition Setup
+  - This will open a new blank setup grid 
 
 ### 2. Layout the devices as below
   - Because the lab has Net Amps 300, choose the source device accordingly. 
@@ -42,7 +43,7 @@ Now we need to configure ECI device specifically.
 ### 4. Configuring Multiport ECI
   1. Click on the center hand icon in the **STIMULATOR, Multi-Port ECI device** 
   2. This will display the ECI panel with default IP Address 
-  3. Note this IP Address and port number should match the ones configured earlier in [Hardware Setup](https://github.com/vucml/psychopynetstation/wiki/Hardware_Setup#ethernetcable).
+  3. Note this IP Address and port number should match the ones configured earlier in [Hardware Setup](https://github.com/vucml/psychopynetstation/wiki/Hardware_Setup/#ethernetcable).
   4. Click **Configure**
   5. Change to match the image as shown below 
 <br><br>
