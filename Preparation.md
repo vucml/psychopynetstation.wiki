@@ -81,4 +81,4 @@ Now that cap is roughly sitting, it's time to adjust it.
 <br>
 -- All screenshots are from EGI manual
 
-### [Go Next > NetStation & Impedance Check](NetStation_and_Impedance_Check)
+#### [Go Next > NetStation & Impedance Check](NetStation_and_Impedance_Check)
