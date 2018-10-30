@@ -12,7 +12,7 @@
   * [Running Experiment](pagename)
   * [Using log files](pagename)
 
-* [Trouble Shooting](pagename)
+* [Trouble Shooting](Trouble_Shooting)
   * [PsychoPy Sound](pagename)
 * [Photocell and DIN](Photocell_DIN)
 * [NetStation Manuals](NetStation_Manuals)
