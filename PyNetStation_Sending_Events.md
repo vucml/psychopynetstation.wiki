@@ -1,12 +1,11 @@
-
-
 ## Using PyNetstation module to connect with EGI NetStation
-Below summarizes the core lines/components from [PyNetstation module](http://www.psychopy.org/api/hardware/egi.html). Components primarily comprises of: 
+You must have completed the hardware and software setup in order to run this stage. Below summarizes the core lines/components of [PyNetstation module](http://www.psychopy.org/api/hardware/egi.html). Components primarily comprises of: 
   - Initializing, connecting to NetStation 
   - Trigger send event code 
   - Disconnecting 
 
 It is referred several times throughout the module description, but it is best to use ns.sync() prior to any send_event codes. 
+
 
 ### Initializing and connecting to NetStation 
 ```
@@ -30,6 +29,7 @@ ns.sync
 ns.send_event(key='event key in 4 letter strings', label="Practice", timestamp=egi.ms_localtime(), description="Any additional info in string", table={'Try#' : trialnum, 'resp' : var1, 'corr' : var2, 'ReaT' : var3, 'durr' : var4}, pad=False)
 ```
 
+
 ### Disconnecting
 
 ```
@@ -41,7 +41,7 @@ ns.disconnect
 <br>
 <a name=ns.sendevent></a>
 
-### From egi.simply:
+### From egi.simple:
 ```
 def send_event(self, key, timestamp=None, label=None, description=None, table=None, pad=False):
         """
