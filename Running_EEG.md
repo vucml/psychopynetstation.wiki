@@ -16,7 +16,7 @@ Below shows each part name for HydroCel GSN.
 [Net disinfection](https://www.egi.com/knowledge-center/net-application/296-membership-net-disinfection-video) (3min)
 
 
-## Step-by-Step Detail with Images
+## Get Started with Step-by-Step Detail
   - [Preparation](Preparation)
   - [NetStation & Impedance Check](NetStation_and_Impedance_Check)
   - [Removing & Disinfecting](Removing_and_Disinfecting)
