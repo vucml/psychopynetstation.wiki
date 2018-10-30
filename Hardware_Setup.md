@@ -1,7 +1,7 @@
 EGI NetStation Manuals: 
 Audio/Visual Device Technical Manual: <br>
 https://drive.google.com/file/d/0B388xdH0Vxl2VUxEWVRHMzFKUlk/view
-
+[ethernet](#connect_ethernetcable)
 NetStation Acquisition Technical Manual (pg 26): <br>
 https://drive.google.com/file/d/0B388xdH0Vxl2eWw5YzAydVBrMms/view
 
@@ -18,7 +18,7 @@ Screenshot below is modified version to match our current lab setting. The red l
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/hardwarelayout.png)
 <br><br>
 Original image can be found in [EGI Audio/Visual Device Technical Manual](https://drive.google.com/file/d/0B388xdH0Vxl2VUxEWVRHMzFKUlk/view). 
-[ethernet](#ethernetcable)
+
 
 ### 1. NetStation Computer/SkyNet (green dotted area)
 This part comprises of the main EEG tools. We have: 
@@ -41,7 +41,7 @@ Key components:
 In the lab, Acer monitor is inside the testing room. 
 
 #### Connecting via Ethernet Cable 
-<a name="#ethernetcable"></a>
+<a name="#connect_ethernetcable"></a>
 There are two ways to connect NetStation computer and PsychoPy computer: 
 
   1. USB Port 
