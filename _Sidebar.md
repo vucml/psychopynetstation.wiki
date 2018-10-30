@@ -3,7 +3,7 @@
   * [Installing PsychoPy](Installing_PsychoPy1.90.3)
   * [Installing PyNetStation](Installing_PyNetStation)
 * [Hardware Setup](Hardware_Setup)
-* [NetStation Workbench](NetStation_Workbench)
+* [NetStation Setup](NetStation_Setup)
   * [PsychoPy](PsychoPy)
   * [NetStation](PsychoPy)
     * [Workbench](Workbench)
