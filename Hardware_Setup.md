@@ -2,9 +2,6 @@ EGI NetStation Manuals:
 Audio/Visual Device Technical Manual: <br>
 https://drive.google.com/file/d/0B388xdH0Vxl2VUxEWVRHMzFKUlk/view
 
-[ethernet](#connectingethernet)
-[avsetup](#avsetup)
-
 NetStation Acquisition Technical Manual (pg 26): <br>
 https://drive.google.com/file/d/0B388xdH0Vxl2eWw5YzAydVBrMms/view
 
@@ -42,13 +39,11 @@ Key components:
   - Keyboards and mouse are connected to both of the monitors 
 
 In the lab, Acer monitor is inside the testing room. 
-<a name="#connectingethernet"></a>
 
 #### Connecting via Ethernet Cable 
-There are two ways to connect NetStation computer and PsychoPy computer: 
+<a name="#connectingethernet"></a>There are two ways to connect NetStation computer and PsychoPy computer: 
 
-  1. USB Port 
-  2. Ethernet Cable
+  1. USB Port & 2. Ethernet Cable
 
 In the lab, C-3PO and SkyNet are connected directly via ethernet cable. See below for ethernet setup. 
 
