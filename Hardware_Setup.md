@@ -2,7 +2,7 @@ EGI NetStation Manuals:
 Audio/Visual Device Technical Manual: <br>
 https://drive.google.com/file/d/0B388xdH0Vxl2VUxEWVRHMzFKUlk/view
 
-[ethernet](#connectethernet)
+[ethernet](#connectingethernet)
 
 NetStation Acquisition Technical Manual (pg 26): <br>
 https://drive.google.com/file/d/0B388xdH0Vxl2eWw5YzAydVBrMms/view
@@ -43,8 +43,7 @@ Key components:
 In the lab, Acer monitor is inside the testing room. 
 
 #### Connecting via Ethernet Cable 
-<a name="#connectethernet"></a>
-There are two ways to connect NetStation computer and PsychoPy computer: 
+<a name="#connectingethernet"></a>There are two ways to connect NetStation computer and PsychoPy computer: 
 
   1. USB Port 
   2. Ethernet Cable
