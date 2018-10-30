@@ -25,4 +25,7 @@ You can use the DVI switcher to show testing room display to mirror the NetStati
 ## Run Sample Experiment 
   
   1. Switch the DVI display to PsychoPy computer 
-  2. Run an example PsychoPy code to try out for basic tasks 
+  2. Run an example PsychoPy code to try out for basic tasks (pyns_expv2.py)
+
+<br>
+[Go Next > Removing & Disinfecting](Removing_and_Disinfecting)
