@@ -42,7 +42,7 @@ Now we need to configure ECI device specifically.
 ### 4. Configuring Multiport ECI
   1. Click on the center hand icon in the **STIMULATOR, Multi-Port ECI device** 
   2. This will display the ECI panel with default IP Address 
-  3. Note this IP Address and port number should match the ones configured earlier in [Hardware Setup](Hardware_Setup)(https://github.com/vucml/psychopynetstation/wiki/Hardware_Setup#ethernetcable).
+  3. Note this IP Address and port number should match the ones configured earlier in [Hardware Setup](https://github.com/vucml/psychopynetstation/wiki/Hardware_Setup#ethernetcable).
   4. Click **Configure**
   5. Change to match the image as shown below 
 <br><br>
@@ -74,5 +74,6 @@ Now we need to configure ECI device specifically.
   4. Fill in **Assign Template Name**, check startup options, and click **Save Session Template**
 
 <br>
+
 #### Now you should see your newly created acquisition setup from the session list, and thus far, you have completed hardware and software setup. As long as you have proper code, you should be able to send events from PsychoPy to NetStation.
 
