@@ -3,6 +3,7 @@ Audio/Visual Device Technical Manual: <br>
 https://drive.google.com/file/d/0B388xdH0Vxl2VUxEWVRHMzFKUlk/view
 
 [ethernet](#connectingethernet)
+[avsetup](#avsetup)
 
 NetStation Acquisition Technical Manual (pg 26): <br>
 https://drive.google.com/file/d/0B388xdH0Vxl2eWw5YzAydVBrMms/view
@@ -75,6 +76,7 @@ In the lab, C-3PO and SkyNet are connected directly via ethernet cable. See belo
 
 
 ## 3. Photocell/AV Device 
+<a name="#avsetup"></a>
 The [EGI Audio/Visual Device Technical Manual](https://drive.google.com/file/d/0B388xdH0Vxl2VUxEWVRHMzFKUlk/view) has detailed info about setting up AV device. Here, we will look at setting up photocell. For full photocell/AV device setup, see [Photocell and DIN](Photocell_DIN). 
 
 Photocell setup is pretty simple.  
