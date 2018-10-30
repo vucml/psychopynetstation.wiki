@@ -33,7 +33,6 @@
 
 3. Unpack the downloaded file, and install. If you have trouble installing, see [Troubleshooting](#troubleshooting) or please reach out to one of the lab manager/RAs with specific error code/message.
  
-----
 #### Brief explanation about the file names in the screenshot:
 
 >  **Standalone:** means it runs as a separate app that comes with all the necessary/useful packages. That's why the file is 200-300MBs compared to just PsychoPy itself which is only 13MB. 
