@@ -18,7 +18,7 @@ Screenshot below is modified version to match our current lab setting. The red l
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/hardwarelayout.png)
 <br><br>
 Original image can be found in [EGI Audio/Visual Device Technical Manual](https://drive.google.com/file/d/0B388xdH0Vxl2VUxEWVRHMzFKUlk/view). 
-
+[ethernet](#ethernetcable)
 
 ### 1. NetStation Computer/SkyNet (green dotted area)
 This part comprises of the main EEG tools. We have: 
