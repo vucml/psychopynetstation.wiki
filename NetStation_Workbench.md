@@ -15,7 +15,7 @@ Workbench is a grid of cells like below. You start with a blank grid, and the id
 <br><br>
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/workbench_device.png)
 <br><br>
-*\*\The general workflow in the workbench is depicted by the red arrow. NetStation expects to start devices from left to right, from top to bottom. So when placing the device in each cell, keep this in mind. The description of each cable color is below from manual. 
+\*\*The general workflow in the workbench is depicted by the red arrow. NetStation expects to start devices from left to right, from top to bottom. So when placing the device in each cell, keep this in mind. The description of each cable color is below from manual. 
 <br><br>
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/workbench_cable.png)
 <br><br>
@@ -42,7 +42,7 @@ Now we need to configure ECI device specifically.
 ### 4. Configuring Multiport ECI
   1. Click on the center hand icon in the **STIMULATOR, Multi-Port ECI device** 
   2. This will display the ECI panel with default IP Address 
-  3. Note this IP Address and port number should match the ones configured earlier in [Hardware Setup](Hardware_Setup#ethernetcable).
+  3. Note this IP Address and port number should match the ones configured earlier in [Hardware Setup](Hardware_Setup)(https://github.com/vucml/psychopynetstation/wiki/Hardware_Setup#ethernetcable).
   4. Click **Configure**
   5. Change to match the image as shown below 
 <br><br>
@@ -73,5 +73,6 @@ Now we need to configure ECI device specifically.
   3. From the new window, scroll to find your newly saved acquisition template 
   4. Fill in **Assign Template Name**, check startup options, and click **Save Session Template**
 
-Now you should see your newly created acquisition setup from the session list, and you are good to go. 
+<br>
+#### Now you should see your newly created acquisition setup from the session list, and thus far, you have completed hardware and software setup. As long as you have proper code, you should be able to send events from PsychoPy to NetStation.
 
