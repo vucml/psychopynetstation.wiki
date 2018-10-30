@@ -3,9 +3,8 @@
   * [Installing PsychoPy](Installing_PsychoPy1.90.3)
   * [Installing PyNetStation](Installing_PyNetStation)
 * [Hardware Setup](Hardware_Setup)
-* [Software Setup](pagename)
+* [NetStation Workbench](NetStation_Workbench)
   * [PsychoPy](PsychoPy)
-    * [Sound Library](PsychoPy_SoundLibrary)
   * [NetStation](PsychoPy)
     * [Workbench](Workbench)
 * [Basic Runthrough](pagename)
@@ -13,7 +12,6 @@
   * [Using log files](pagename)
 
 * [Trouble Shooting](Trouble_Shooting)
-  * [PsychoPy Sound](pagename)
 * [Photocell and DIN](Photocell_DIN)
 * [NetStation Manuals](NetStation_Manuals)
 * [PyNetStation Sending Events](PyNetStation_Sending_Events)
