@@ -36,16 +36,20 @@
 ----
 #### Brief explanation about the file names in the screenshot:
 
-  **Standalone:** means it runs as a separate app that comes with all the necessary/useful packages. That's why the file is 200-300MBs compared to just PsychoPy itself which is only 13MB. 
-
-  **PsychoPy2_:** refers to the current version, which is PsychoPy2. PsychoPy3 is available in beta version.
-
-  **PY3:** means it uses Python 3.X version, if you have Python 3.X installed in your device. Mac devices have Python 2.7 built-in. If you are having errors downloading, download Python 2 version to see if it works. 
+>  **Standalone:** means it runs as a separate app that comes with all the necessary/useful packages. That's why the file is 200-300MBs compared to just PsychoPy itself which is only 13MB. 
+>
+>  **PsychoPy2_:** refers to the current version, which is PsychoPy2. PsychoPy3 is available in beta version.
+>
+>  **PY3:** means it uses Python 3.X version, if you have Python 3.X installed in your device. Mac devices have Python 2.7 built-in. If you are having errors downloading, download Python 2 version to see if it works. 
 File without PY3: means it uses Python 2.X version. 
 
 
 ## Manual Install: 
 PsychoPy can be buggy, and if you are having trouble launching the program, you can manually install PsychoPy, and you either need pip or Anaconda in order to do so. As of now, refer to PsychoPy's official page for instructions: [http://psychopy.org/installation.html](http://psychopy.org/installation.html)
+
+
+## Demo Packs: 
+Once PsychoPy is installed, you can try running the demo packs to test your stimuli and sound work. PsychoPy provides different Demos from builder and coder view. While you are in either of one view, you can click on demos, from the menu and unpack. 
 
 
 ## Troubleshooting: 
