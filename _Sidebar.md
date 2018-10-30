@@ -4,9 +4,7 @@
   * [Installing PyNetStation](Installing_PyNetStation)
 * [Hardware Setup](Hardware_Setup)
 * [NetStation Setup](NetStation_Setup)
-  * [PsychoPy](PsychoPy)
-  * [NetStation](PsychoPy)
-    * [Workbench](Workbench)
+
 * [Basic Runthrough](pagename)
   * [Running Experiment](pagename)
   * [Using log files](pagename)
