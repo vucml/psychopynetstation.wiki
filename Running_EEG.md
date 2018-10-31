@@ -4,7 +4,7 @@ Below shows each part name for HydroCel GSN.
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/eeg_overview1.png)
 
 
-## <a name="#quick_videos"></a>Quick Videos: 
+## <a name=#quick.videos></a>Quick Videos: 
 [Overview/Refresher video](https://www.egi.com/knowledge-center/net-application/707-net-application-refresher-video) (3min)
 
 [Head measurement](https://www.egi.com/knowledge-center/net-application/245-membership-head-measurement) (3min)
