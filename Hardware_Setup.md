@@ -41,7 +41,7 @@ Key components:
 In the lab, Acer monitor is inside the testing room. 
 
 #### Connecting via Ethernet Cable 
-<a href='#ethernet' id='avsetup' class='ethernet' aria-hidden='true'></a>There are two ways to connect NetStation computer and PsychoPy computer: 
+<a href='#ethernet' id='ethernet' class='anchor' aria-hidden='true'></a>There are two ways to connect NetStation computer and PsychoPy computer: 
 
   1. USB Port & 2. Ethernet Cable
 
