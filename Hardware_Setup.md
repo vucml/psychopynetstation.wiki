@@ -40,8 +40,8 @@ Key components:
 
 In the lab, Acer monitor is inside the testing room. 
 
-#### Connecting via Ethernet Cable 
-<a href='#ethernet' id='ethernet' class='anchor' aria-hidden='true'></a>There are two ways to connect NetStation computer and PsychoPy computer: 
+#### Connecting via Ethernet Cable <a href='#ethernet' id='ethernet' class='anchor' aria-hidden='true'></a>
+There are two ways to connect NetStation computer and PsychoPy computer: 
 
   1. USB Port & 2. Ethernet Cable
 
@@ -70,8 +70,8 @@ In the lab, C-3PO and SkyNet are connected directly via ethernet cable. See belo
 \*\*Note that IP address above is different by 1. Also, make sure Firewalls are off in both computers. 
 
 
-## 3. Photocell/AV Device
-<a href='#avsetup' id='avsetup' class='anchor' aria-hidden='true'></a>
+## 3. Photocell/AV Device<a href='#avsetup' id='avsetup' class='anchor' aria-hidden='true'></a>
+
 The [EGI Audio/Visual Device Technical Manual](https://drive.google.com/file/d/0B388xdH0Vxl2VUxEWVRHMzFKUlk/view) has detailed info about setting up AV device. Here, we will look at setting up photocell. For full photocell/AV device setup, see [Photocell and DIN](Photocell_DIN). 
 
 Photocell setup is pretty simple.  
