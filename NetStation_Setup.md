@@ -51,11 +51,12 @@ Now we need to configure ECI device specifically.
 <br><br>
 
 ### 5. Configuring DIN/photocell
-<a name="#dinpanel"></a>
+<a href='#nsavsetup' id='nsavsetup' class='anchor' aria-hidden='true'></a>
 
   1. From NetStation top menu bar, go to **Panels** > **Digital Input Controls** 
   2. Digital Input Controls panel should show up. If the panel is collapsed, click on the arrow to expand
-  3. In **Source** tab, make sure **EGI Response Pad** is selected 
+  3. In **Source** tab, make sure **EGI Response Pad** is selected <br>
+    - If you select **TTL**, this measures color contrast from white to black 
   4. Go to **Events** tab, click on **Single Channel**
   5. In the input part, click on third square from the right, which is 3
     - Note this DIN3 is in accordance with the previous [DIN/photocell setup](https://github.com/vucml/psychopynetstation/wiki/Hardware_Setup#avsetup). 
