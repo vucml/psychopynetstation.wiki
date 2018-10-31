@@ -51,6 +51,8 @@ Now we need to configure ECI device specifically.
 <br><br>
 
 ### 5. Configuring DIN/photocell
+<a name="#dinpanel"></a>
+
   1. From NetStation top menu bar, go to **Panels** > **Digital Input Controls** 
   2. Digital Input Controls panel should show up. If the panel is collapsed, click on the arrow to expand
   3. In **Source** tab, make sure **EGI Response Pad** is selected 
