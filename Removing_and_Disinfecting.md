@@ -11,7 +11,7 @@
 
 
 ## 2. Disinfectant Formulation 
-If you already have disinfectant, you may skip this. Disinfectant is good for **12-14 days.** <br>
+If you already have disinfectant, you may skip to #3. Disinfectant is good for **12-14 days.** <br>
 **Always check for expiration date** written on the bucket lid before use. 
 
   1. Fill the **disinfectant bucket** with 2 liters of warm tap water 
@@ -19,7 +19,7 @@ If you already have disinfectant, you may skip this. Disinfectant is good for **
   3. Gently stir to mix the solution 
 
 
-## 3. Disinfecting/Rinsing 
+## 3. Rinsing-Disinfecting-Rinsing
 
   1. Fill the **rinsing bucket** half full
   2. Rinse the net sensors in warm tap water (water can be turned on while rinsing)<br> 
