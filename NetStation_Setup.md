@@ -43,7 +43,7 @@ Now we need to configure ECI device specifically.
 ### 4. Configuring Multiport ECI
   1. Click on the center hand icon in the **STIMULATOR, Multi-Port ECI device** 
   2. This will display the ECI panel with default IP Address 
-  3. Note this IP Address and port number should match the ones configured earlier in [Hardware Setup](https://github.com/vucml/psychopynetstation/wiki/Hardware_Setup#connectingethernet).
+  3. Note this IP Address and port number should match the ones configured earlier in [Hardware Setup](https://github.com/vucml/psychopynetstation/wiki/Hardware_Setup#ethernet).
   4. Click **Configure**
   5. Change to match the image as shown below 
 <br><br>
