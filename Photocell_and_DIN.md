@@ -1,9 +1,6 @@
 EGI provides manual specifically for AV device setup: <br>
 https://drive.google.com/file/d/0B388xdH0Vxl2VUxEWVRHMzFKUlk/view
 
-### Required: 
-You should have completed [physical setup of photocell](https://github.com/vucml/psychopynetstation/wiki/Hardware_Setup#avsetup) and [NetStation DIN setup](https://github.com/vucml/psychopynetstation/wiki/NetStation_Setup#nsavsetup).
-
 ## Overview
 
 Photocell measures the change in contrast of color. So, if placed flat, perpendicularly on the stimulus monitor, it will send a digital input signal (DIN) to NetStation. Photocell is an optional device, which is primarily used to provide second-hand measurement for stimuli onset timing. 
