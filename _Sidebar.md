@@ -5,9 +5,9 @@
 * [Hardware Setup](Hardware_Setup)
 * [NetStation Setup](NetStation_Setup)
 
-* [Basic Runthrough](pagename)
-  * [Running Experiment](pagename)
-  * [Using log files](pagename)
+* [Basic Tests](Basic_Tests)
+  * [Sending Events](Sending_Events)
+  * [Photocell & DIN](Photocell_and_DIN)
 
 * [Photocell and DIN](Photocell_DIN)
 * [PyNetStation Sending Events](PyNetStation_Sending_Events)
