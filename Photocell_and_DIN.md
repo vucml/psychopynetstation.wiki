@@ -2,6 +2,8 @@ EGI provides manual specifically for AV device setup: <br>
 https://drive.google.com/file/d/0B388xdH0Vxl2VUxEWVRHMzFKUlk/view
 <br>
 [Avtest](#avtest)
+<br>
+[photocelltest](#photocelltest)
 ## Overview
 
 Photocell measures the change in contrast of color. So, if placed flat, perpendicularly on the stimulus monitor, it will send a digital input signal (DIN) to NetStation. Photocell is an optional device, which is primarily used to provide second-hand measurement for stimuli onset timing. 
@@ -16,7 +18,9 @@ There are three DIN lights, with each representing different duration values.
 
 
 ## AV/Photocell Test 
-<a name="#avtest"></a>By thus far, you should have physically installed photocell. This will guide you through testing that your AV device/photocell is properly connected. The **pyns_photocell.py** file that is used for testing purpose simply by default shows 5 white rectangles blinking. If you have photocell properly placed on top of the white area, you should be seeing DIN3 event logged in NetStation. 
+<a name="#avtest"></a>
+<br>
+<a href='#photocelltest' id='photocelltest' class='anchor' aria-hidden='true'></a>By thus far, you should have physically installed photocell. This will guide you through testing that your AV device/photocell is properly connected. The **pyns_photocell.py** file that is used for testing purpose simply by default shows 5 white rectangles blinking. If you have photocell properly placed on top of the white area, you should be seeing DIN3 event logged in NetStation. 
 
   1. Clone the repository if you haven't done so by: 
 
