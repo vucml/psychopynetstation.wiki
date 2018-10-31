@@ -21,7 +21,7 @@ Workbench is a grid of cells like below. You start with a blank grid, and the id
 <br><br>
 Note that the core components of reading EEG involve source, display, and recorder devices, while because we are connecting PsychoPy from one computer to the NetStation computer, we also want to use the **Multi-Port ECI** device, which basically lets NetStation read in event info from PsychoPy. 
 
-## Configuring
+## Configuring<a href='#acquisition' id='acquisition' class='anchor' aria-hidden='true'></a>
 
 ### 1. Open NetStation. Navigate: Customization > Acquisition Setup
   - This will open a new blank setup grid 
@@ -50,8 +50,7 @@ Now we need to configure ECI device specifically.
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/workbench_eci.png)
 <br><br>
 
-### 5. Configuring DIN/photocell
-<a href='#nsavsetup' id='nsavsetup' class='anchor' aria-hidden='true'></a>
+### 5. Configuring DIN/photocell<a href='#nsavsetup' id='nsavsetup' class='anchor' aria-hidden='true'></a>
 
   1. From NetStation top menu bar, go to **Panels** > **Digital Input Controls** 
   2. Digital Input Controls panel should show up. If the panel is collapsed, click on the arrow to expand
