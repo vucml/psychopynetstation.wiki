@@ -18,7 +18,7 @@ There are three DIN lights, with each representing different duration values.
 
 
 ## AV/Photocell Test 
-This will guide you through testing that your AV device/photocell is properly connected. The **pyns_photocell.py** file that is used for testing purpose simply by default shows 5 white rectangles blinking. If you have photocell properly placed on top of the white area, you should be seeing DIN3 event logged in NetStation. 
+This will guide you through testing if the AV device/photocell is properly connected. The [pyns_photocell.py](https://github.com/vucml/psychopynetstation/blob/master/basic/pyns_photocell.py) file here simply blinks 5 white rectangles. If you have photocell properly placed on top of the white area, you should be seeing DIN3 event logged in NetStation whenever the square blinks. 
 
   1. Clone the repository if you haven't done so by: 
 
@@ -33,3 +33,6 @@ git clone https://github.com/vucml/psychopynetstation.git
   4. Before running the code, make sure you loaded proper acquisition setup, and is turned on 
 
   5. Run the code, and you should see **DIN3** marked in the event panel as the white rectangle blinks 
+<br><br>
+![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/photocell_din.png)
+<br><br>
