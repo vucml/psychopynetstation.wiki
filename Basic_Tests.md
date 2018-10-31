@@ -1,0 +1,1 @@
+You should have completed [physical setup of photocell](https://github.com/vucml/psychopynetstation/wiki/Hardware_Setup#avsetup) and [NetStation DIN setup](https://github.com/vucml/psychopynetstation/wiki/NetStation_Setup#nsavsetup).
