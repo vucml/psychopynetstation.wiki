@@ -18,3 +18,6 @@ https://discourse.psychopy.org
 
 - Programming in Psychology: <br>
 http://www.djmannion.net/psych_programming/introduction.html
+
+
+#### [Go Next > Installing PsychoPy](Installing_PsychoPy1.90.3) 
