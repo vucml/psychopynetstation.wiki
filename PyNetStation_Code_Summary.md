@@ -1,5 +1,7 @@
+If you have basic understanding of how PsychoPy and NetStation communicate, you can use the summarized codes below to insert them to your own experiments. 
+
 ## Using PyNetstation module to connect with EGI NetStation
-You must have completed the hardware and software setup in order to run this stage. Below summarizes the core lines/components of [PyNetstation module](http://www.psychopy.org/api/hardware/egi.html). Components primarily comprises of: 
+Below summarizes the core functions/components of [PyNetstation module](http://www.psychopy.org/api/hardware/egi.html). Components primarily comprises of: 
   - Initializing, connecting to NetStation 
   - Trigger send event code 
   - Disconnecting 
