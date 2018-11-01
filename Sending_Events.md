@@ -47,7 +47,7 @@ We will now compare timing difference between events logged in PsychoPy and NetS
 
   5. Click 'Run' and it will process your uploaded recording file to export just the events as text file 
 
-  6. Move the resulted text file to your PsychoPy basic folder, and rename it to something like 'nslog'. From this on, this text file will be referred to as 'nslog'.
+  6. Move the resulted NetStation event text file to your PsychoPy basic folder, and rename it to something like 'nslog'. From this on, this text file will be referred to as 'nslog'.
 
 
 ## Comparing Timing Difference 
@@ -55,11 +55,19 @@ Now that we have both log files from both PsychoPy and NetStation, we will check
 
   1. In terminal, 
 ```
-python -i nsevent_to_csv.py 
+python -i auto_compare_log.py 
 ``` 
 
-  2. Once python is loaded, 
+  2. In python, 
 ```python 
-nsevent_to_csv
+auto_compare_log('nslog') # insert your renamed NetStation event name with quotation marks
+``` 
 
+This should print something like: 
+> average delay between nslog and pylog: [6, 2, 0, 5]
+> average difference is 3.25ms
+
+Here average difference is the average of the list of difference (6 + 2 + 0 + 5) / 4 
+
+** If you have average difference above 15-20ms, it is a bad sign that there is some delay between PsychoPy and NetStation 
  
