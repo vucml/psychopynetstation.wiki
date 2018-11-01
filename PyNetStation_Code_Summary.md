@@ -8,7 +8,7 @@ It is referred several times throughout the module description, but it is best t
 
 
 ### Initializing and connecting to NetStation 
-```
+```python
 import egi.simple as egi
 ms_localtime = egi.ms_localtime # gives local time in ms 
 ns = egi.Netstation() 
@@ -24,7 +24,7 @@ Insert the code below (sync and send_event) whenever you want to send signal to 
 Note in ns.send_event, 'key', 'label', and 'description' must be in string format. <br>
 See at end to see details of [ns.send_event](#ns.sendevent). 
 
-```
+```python
 ns.sync
 ns.send_event(key='event key in 4 letter strings', label="Practice", timestamp=egi.ms_localtime(), description="Any additional info in string", table={'Try#' : trialnum, 'resp' : var1, 'corr' : var2, 'ReaT' : var3, 'durr' : var4}, pad=False)
 ```
@@ -32,7 +32,7 @@ ns.send_event(key='event key in 4 letter strings', label="Practice", timestamp=e
 
 ### Disconnecting
 
-```
+```python
 ns.StopRecording()
 #ns.EndSession() # this quits out netstation so commented out
 ns.disconnect
@@ -42,7 +42,7 @@ ns.disconnect
 <a name=ns.sendevent></a>
 
 ### From egi.simple:
-```
+```python
 def send_event(self, key, timestamp=None, label=None, description=None, table=None, pad=False):
         """
         Send an event ; note that before sending any events a sync() has to be called
