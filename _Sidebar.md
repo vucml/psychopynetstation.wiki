@@ -10,8 +10,7 @@
   * [Photocell & DIN](Photocell_and_DIN)
   * [Full Basic EEG](Full_Basic_EEG)
 
-* [Photocell and DIN](Photocell_DIN)
-* [PyNetStation Sending Events](PyNetStation_Sending_Events)
+* [PyNetStation Code Summary](PyNetStation_Code_Summary)
 * [Running EEG](Running_EEG)
   * [Preparation](Preparation)
   * [NetStation & Impedance Check](NetStation_and_Impedance_Check)
