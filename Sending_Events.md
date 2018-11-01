@@ -68,6 +68,9 @@ This should print something like:
 > average difference is 3.25ms
 
 Here average difference is the average of the list of difference (6 + 2 + 0 + 5) / 4 
+** What the function basically does is that it extracts out and cleans all the timestamps from each Psychopy log and NetStation log. Then in each of the log, the timestamps are subtracted. ie. timestamp2 - timestamp1, timestamp3 - timestamp 2, ..., and timestampN - timestamp(N-1) in order to find the relative timing difference. Then the two differences are compared to find the average relative difference. 
 
 ** If you have average difference above 15-20ms, it is a bad sign that there is some delay between PsychoPy and NetStation 
- 
+
+#### [Go Next > Photocell & DIN](Photocell_and_DIN)
+#### [Go Next > Full Basic EEG](Full_Basic_EEG)
