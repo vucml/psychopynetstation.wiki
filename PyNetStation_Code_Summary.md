@@ -28,9 +28,13 @@ See at end to see details of [ns.send_event](#ns.sendevent).
 
 ```python
 ns.sync
-ns.send_event(key='event key in 4 letter strings', label="Practice", timestamp=egi.ms_localtime(), description="Any additional info in string", table={'Try#' : trialnum, 'resp' : var1, 'corr' : var2, 'ReaT' : var3, 'durr' : var4}, pad=False)
+ns.send_event(key='event key in 4 letter strings', 
+              label="Practice", timestamp=egi.ms_localtime(), 
+              description="Any additional info in string", 
+              table={'Try#' : trialnum, 'resp' : var1, 'corr' : var2, 
+              'ReaT' : var3, 'durr' : var4}, pad=False)
 ```
-
+  - You can change `table` values as you want. These values will be printed out in port panel log but will not be saved on resulted data file. So basically, it is just like a reference while running NetStation. It is wise not to use so many letters/words as it can affect timing. 
 
 ### Disconnecting
 
