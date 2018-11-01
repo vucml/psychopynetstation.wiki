@@ -38,7 +38,7 @@ We will now compare timing difference between events logged in PsychoPy and NetS
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/event_export1.png)
 <br><br>
 
-  3. Click **Create...** and select **Event Export**
+  3. Click **Create...** and select **Event Export**<a href='#eventexport' id='eventexport' class='anchor' aria-hidden='true'></a>
 
   4. Name the event type and change the settings as below. You can ignore the "Available event types". You can exit by clicking 'x'   
 <br><br>
