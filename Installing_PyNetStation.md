@@ -4,3 +4,7 @@ To install PyNetStation module, in terminal type:
 ```
 pip install egi 
 ``` 
+
+#### [Go Next > Hardware Setup](Hardware_Setup)
+
+#### [Go to Top](https://github.com/vucml/psychopynetstation/wiki/Installing_PyNetStation)
