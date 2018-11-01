@@ -21,34 +21,39 @@ Make sure the subject only used shampoo and ideally has no makeup. Do not apply 
   3. Refer to side mark on bucket, and add 1 liter of **distilled warm water** (Using water jug to pour half hot, half cold water) (no hotter than 37C)
   4. Using teaspoon labeled 'shampoo', put 1 full scoop (5cc) of **Johnson's Baby Shampoo** in bucket 
   5. Stir until KCl is completely dissolved
-  
-
-## 2. Soak the Cap
-If you do not know what size cap to use, see #3. [Head Measurement](#headmeasurement) below 
-  1. Soak sensor of the cap in electrolyte for 5 minutes to soak the sponges (Use timer)<br>
-    - **CAUTION:** Make sure the liquid does not flow down to connector part 
-  2. For first few seconds, gently shake/agitate the cap sensors
 
 
-## 3. Head Measurement 
+## 2. Measure Head Circumference: 
+We need to measure the head circumference of the subject to identify proper size of cap. Whenever you are measuring, ask the subject to use his/her index finger to secure one end of the tape. Using measuring tape, measure the following: 
 
-<a name="#headmeasurement"></a>Here, we measure head size to identify proper size of cap and determine vertex point. Ask the subject to use his/her index finger to secure one end of the tape. Using measuring tape, measure the following: 
-
-  1. **Head circumference:** is largest part of the head. Generally from glabella (brow ridge) to 2.5cm above the inion (bump on back of the skull) <br>
+  - **Head circumference:** is largest part of the head. Generally from glabella (brow ridge) to 2.5cm above the inion (bump on back of the skull) <br>
     - Cap size follows as below: 
       - small: 54-56cm 
       - medium: 56-58cm
       - large: more than 58cm<br>
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/preparation_headcircumference.png)
 
-  2. **Vertex point:** is the intersection of:
-      - Nasion (indented area where bridge of nose meets skull) and inion (bump on back of the skull) 
-      - Preauricular points of left and right 
+
+## 3. Soak the Cap
+
+  1. Soak the sensor of the cap in electrolyte for 5 minutes (Use timer and make sure all sensors are submerged)<br>
+    - **CAUTION:** Make sure the liquid does not flow down to connector part 
+  2. For first few seconds, gently shake/agitate the cap sensors
+
+
+## 4. Head Measurement 
+We need to find the vertex point, which serves as the reference point when applying the cap to subject. Using measuring tape, measure: 
+
+  - Front to back/Nasion (indented area where bridge of nose meets skull) and inion (bump on back of the skull) 
+  - Side to side/Preauricular points of left and right 
+ 
+**Vertex point:** is the intersection of nasion and preauricular points of left and right 
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/preparation_vertexpoint.png)
 
-  3. Mark the halfway points with red marker of front to back, and ear to ear. The intersection is the vertex point
+  - Mark the halfway points with red marker of front to back, and ear to ear. The intersection is the vertex point
 
-## 4. Capplication
+
+## 5. Capplication
 
   1. Drape a towel over subject's shoulder, and give extra towel to subject 
   2. After **5 min** of soaking, lift cap sensor and gently shake few times to remove excess electrolytes 
@@ -62,7 +67,7 @@ If you do not know what size cap to use, see #3. [Head Measurement](#headmeasure
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/preparation_application.png)
 
  
-## 5. Initial Adjustment
+## 6. Initial Adjustment
 Now that cap is roughly sitting, it's time to adjust it. 
 
 **3 Color straps:**<br>
