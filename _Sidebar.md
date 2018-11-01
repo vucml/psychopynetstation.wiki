@@ -6,8 +6,9 @@
 * [NetStation Setup](NetStation_Setup)
 
 * [Basic Tests](Basic_Tests)
-  * [Sending Events](Sending_Events)
+  * [Sending Events & Timing Check](Sending_Events_and_Timing_Check)
   * [Photocell & DIN](Photocell_and_DIN)
+  * [Full Basic EEG](Full_Basic_EEG)
 
 * [Photocell and DIN](Photocell_DIN)
 * [PyNetStation Sending Events](PyNetStation_Sending_Events)
