@@ -84,6 +84,6 @@ Completing this part should allow PsychoPy to send event tags to NetStation. For
 Thus far, you have completed hardware and software setup. As long as you have proper code, you should be able to send events from PsychoPy to NetStation.
 
 
-#### [Go Next > [Basic Tests](Basic_Tests)
+#### [Go Next > Basic Tests](Basic_Tests)
 
 #### [Go to Top](https://github.com/vucml/psychopynetstation/wiki/NetStation_Setup)
