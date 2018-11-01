@@ -64,7 +64,7 @@ auto_compare_log('nslog') # insert your renamed NetStation event name with quota
 ``` 
 
 This should print something like: 
-> average delay between nslog and pylog: [6, 2, 0, 5]
+> average delay between nslog and pylog: [6, 2, 0, 5]<br>
 > average difference is 3.25ms
 
 Here average difference is the average of the list of difference (6 + 2 + 0 + 5) / 4 
