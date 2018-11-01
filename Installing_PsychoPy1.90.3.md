@@ -55,3 +55,7 @@ Once PsychoPy is installed, you can try running the demo packs to test your stim
 <a name="#troubleshooting"></a>If you installed PsychoPy as above, but does not work, first try installing both versions of PsychoPy 1.90.3 with Python 2 and Python 3. So far, we were able to circumvent any install problems with this. 
 
 However, if problem persists, contact lab manager/RA or refer to: http://www.psychopy.org/troubleshooting.html
+
+#### [Go Next > Installing PyNetStation](Installing_PyNetStation)
+
+#### [Go to Top](https://github.com/vucml/psychopynetstation/wiki/Installing_PsychoPy1.90.3)
