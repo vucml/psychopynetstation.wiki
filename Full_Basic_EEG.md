@@ -75,10 +75,10 @@ example2 = pyns_pc('example_pylog', 'example_nslog', 'wsq', 'sbl','scl','sop','s
   - Note there is bunch of hard-coded Warning showing up. Currently, there is some issue with measuring onset timing of the sound presented in pyns_exp.py so the 300-500ms lag is inevitable. 
   - Type 'help(pyns_pc)' for detail 
 
-Example of result is shown in [here, Jupyter Notebook](https://github.com/vucml/psychopynetstation/blob/master/example.html)
+Example of result is the example.html in the same directory.
 
 Once you are done, you can now try customizing your own experiment code: 
 
-#### [Go Next > PyNetStation Code Summary](PyNetStation_Code_Summary)
+#### [Go to Top](https://github.com/vucml/psychopynetstation/wiki/Full_Basic_EEG)                      [Go Next > PyNetStation Code Summary](PyNetStation_Code_Summary)
 
 #### [Go to Top](https://github.com/vucml/psychopynetstation/wiki/Full_Basic_EEG)
