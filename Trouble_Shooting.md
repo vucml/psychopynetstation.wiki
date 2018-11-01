@@ -1,4 +1,7 @@
+This section will be constantly updated for addressing any encountered trouble issues. 
+
 ## PsychoPy
+
 ### PsychoPy Sound Library
 
 Sound seems to be a developing area in PsychoPy. PsychoPy provides three build in audio-libraries: 
@@ -20,3 +23,14 @@ For any of these issues, it could mean the current sound library that is set is 
 
 Reference: <br>
 [http://www.psychopy.org/api/sound.html](http://www.psychopy.org/api/sound.html)
+
+
+## NetStation 
+
+### Could not detect a Net Amps Amplifer 
+Often times, when turning on/opening a session, such error message could show up. 
+![](https://github.com/vucml/psychopynetstation/blob/master/img/netampserror.png)
+
+Solution: 
+  - Of course, make sure the physical wires are connected properly 
+  - Often times, it's likely that NetStation did not quit out properly. Simply quit out from NetStation again and relaunch it. 
