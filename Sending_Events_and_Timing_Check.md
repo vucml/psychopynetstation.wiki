@@ -1,4 +1,4 @@
-Using [pyns_auto.py](https://github.com/vucml/psychopynetstation/blob/master/basic/pyns_auto.py), we can test PsychoPy events are sent properly and in timely manner. 
+Using [pyns_auto.py](https://github.com/vucml/psychopynetstation/blob/master/basic/pyns_auto.py), we can test PsychoPy events are sent properly and in timely manner. The file uses PyNetStation module to let PsychoPy communicate with NetStation. Core components of the module are summarized in [PyNetStation Code Summary](PyNetStation_Code_Summary).
 
 ## Sending Events 
 
