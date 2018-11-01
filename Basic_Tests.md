@@ -7,4 +7,4 @@ Both 1 and 2 do not require actual cap to be connected to amplifier. We just wan
 After completing 1 and 2, you can try running a [full basic task](Full_Basic_EEG) (using [pyns_exp.py](https://github.com/vucml/psychopynetstation/blob/master/pyns_exp.py)) that makes subject with cap perform basic eye blinks, look at different directions, and open/close eyes. It also tests sending events, photocell/DIN, NetStation recording, and timing are all good. If you haven't tried 1 and 2, it is recommended to do those first. 
 
 
-#### [Go Next > Sending Events](Sending_Events)
+#### [Go Next > Sending Events & Timing Check](Sending_Events_and_Timing_Check)
