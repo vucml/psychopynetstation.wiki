@@ -35,3 +35,8 @@ git clone https://github.com/vucml/psychopynetstation.git
 <br><br>
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/photocell_din.png)
 <br><br>
+
+
+#### [Go Next > Full Basic EEG](Full_Basic_EEG)
+
+#### [Go to Top](https://github.com/vucml/psychopynetstation/wiki/Photocell_and_DIN)
