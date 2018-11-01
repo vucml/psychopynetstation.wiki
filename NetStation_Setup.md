@@ -43,12 +43,14 @@ Now we need to configure ECI device specifically.
 ### 4. Configuring Multiport ECI
   1. Click on the center hand icon in the **STIMULATOR, Multi-Port ECI device** 
   2. This will display the ECI panel with default IP Address 
-  3. Note this IP Address and port number should match the ones configured earlier in [Hardware Setup](https://github.com/vucml/psychopynetstation/wiki/Hardware_Setup#ethernet).
-  4. Click **Configure**
-  5. Change to match the image as shown below 
+  3. Note the IP Address should match the one configured earlier in [Hardware Setup](https://github.com/vucml/psychopynetstation/wiki/Hardware_Setup#ethernet)
+  4. For port number, use the default 55513
+  5. Click **Configure**
+  6. Change to match the image as shown below 
 <br><br>
 ![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/workbench_eci.png)
 <br><br>
+Completing this part should allow PsychoPy to send event tags to NetStation. For runthrough, see [Sending Events & Timing Check](https://github.com/vucml/psychopynetstation/wiki/Sending_Events_and_Timing_Check).
 
 ### 5. Configuring DIN/photocell<a href='#nsavsetup' id='nsavsetup' class='anchor' aria-hidden='true'></a>
 
