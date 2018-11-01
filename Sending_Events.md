@@ -1,0 +1,65 @@
+Using [pyns_auto.py](https://github.com/vucml/psychopynetstation/blob/master/basic/pyns_auto.py), we can test PsychoPy events are sent properly and in timely manner. 
+
+## Sending Events 
+
+  1. Clone the repository if you haven't done so by: 
+
+```
+git clone https://github.com/vucml/psychopynetstation.git
+``` 
+
+  2. Make sure PsychoPy computer is connected to NetStation computer, and that proper [acquisition setup](https://github.com/vucml/psychopynetstation/wiki/NetStation_Setup#acquisition) is loaded and turned 'on'. 
+
+  2. Navigate to **basic** folder and open **pyns_auto.py** in either PsychoPy or simply Python <br>
+    - Using Python, type: 
+``` 
+python -i pyns_auto.py
+``` 
+
+  3. This will start sending total 5 events labeled 'auto' to NetStation with +1 second increments. Also, type `beep()` to send custom event labeled 'beep'
+<br><br>
+![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/auto_event.png)
+<br><br>
+  4. Once 5 auto events are sent, **Close** recording in NetStation, and exit python or PsychoPy
+
+  5. Check the resulted files in: 
+    A. PsychoPy computer: check that **autolog.csv** is created in the basic folder
+    B. NetStation computer: check the recording file name 
+
+
+## Exporting NetStation Events 
+We will now compare timing difference between events logged in PsychoPy and NetStation. Before, we need to export NetStation events to text file
+
+  1. In NetStation top menu bar, go to **Tools** > **Waveform Tools** <br>
+    - Note, Waveform Tools is essential tool for exporting and cleaning data. It is also used in [deriving ERP](ERP_Derivation)
+
+  2. Click **Add** or drag the recording file to the **Inputs** box 
+<br><br>
+![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/event_export1.png)
+<br><br>
+
+  3. Click **Create...** and select **Event Export**
+
+  4. Name the event type and change the settings as below. You can ignore the "Available event types". You can exit by clicking 'x'   
+<br><br>
+![](https://github.com/vucml/PsychoPyNetStation/blob/master/img/event_export2.png)
+<br><br>
+
+  5. Click 'Run' and it will process your uploaded recording file to export just the events as text file 
+
+  6. Move the resulted text file to your PsychoPy basic folder, and rename it to something like 'nslog'. From this on, this text file will be referred to as 'nslog'.
+
+
+## Comparing Timing Difference 
+Now that we have both log files from both PsychoPy and NetStation, we will check for timing difference to make sure that there is no significant delay in events being sent to NetStation. 
+
+  1. In terminal, 
+```
+python -i nsevent_to_csv.py 
+``` 
+
+  2. Once python is loaded, 
+```python 
+nsevent_to_csv
+
+ 
