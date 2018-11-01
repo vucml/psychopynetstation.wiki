@@ -79,6 +79,6 @@ Example of result is the example.html in the same directory.
 
 Once you are done, you can now try customizing your own experiment code: 
 
-#### [Go to Top](https://github.com/vucml/psychopynetstation/wiki/Full_Basic_EEG)                      [Go Next > PyNetStation Code Summary](PyNetStation_Code_Summary)
+#### [Go Next > PyNetStation Code Summary](PyNetStation_Code_Summary)
 
 #### [Go to Top](https://github.com/vucml/psychopynetstation/wiki/Full_Basic_EEG)
