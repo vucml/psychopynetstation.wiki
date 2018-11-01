@@ -81,3 +81,7 @@ Photocell setup is pretty simple.
   3. Plug the photocell cable to 'Photocell' port on the AV device 
   4. Place the photocell on the stimuli screen 
 
+
+#### [Go Next > NetStation Setup](NetStation_Setup)
+
+#### [Go to Top](https://github.com/vucml/psychopynetstation/wiki/Hardware_Setup)
