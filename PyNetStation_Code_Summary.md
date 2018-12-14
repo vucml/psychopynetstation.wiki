@@ -34,7 +34,7 @@ ns.send_event(key='event key in 4 letter strings',
               table={'Try#' : trialnum, 'resp' : var1, 'corr' : var2, 
               'ReaT' : var3, 'durr' : var4}, pad=False)
 ```
-  - You can change `table` values as you want. These values will be printed out in port panel log but will not be saved on resulted data file. So basically, it is just like a reference while running NetStation. It is wise not to use so many letters/words as it can affect timing. 
+  - You can change `table` values as you want. These values will be printed out in port panel log as the NetStation is communicating with PsychoPy. Once the recorded file is saved, `key`, `label`, and `table` values will be saved out in event info of the resulted NetStation file. Note, the table is basically the Python dictionary form and the keys need to be 4 letter digits.  
 
 ### Disconnecting
 
