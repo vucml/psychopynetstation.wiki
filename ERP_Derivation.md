@@ -37,6 +37,8 @@ This process will be automatized through automatic detection.
 
 ## Deriving ERP 
 
+"Waveform Tools" (From menu, 'Tools' > 'Waveform Tools') has all the processes used for ERP derivation. Open it up. 
+
 
 
 
