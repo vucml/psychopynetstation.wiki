@@ -22,6 +22,13 @@ Currently known problems are:
 For any of these issues, it could mean the current sound library that is set is not working properly. If using 'pyo' or 'sounddevice', try deleting them and apply 'pygame' instead. 
 
 Reference: <br>
+You can manually code the preference of PsychoPy to order which sound library to look for: 
+```
+from psychopy import prefs
+prefs.general['audioLib'] = ['pygame','pyo']
+```
+
+Reference: <br>
 [http://www.psychopy.org/api/sound.html](http://www.psychopy.org/api/sound.html)
 
 
@@ -32,5 +39,12 @@ Often times, when turning on/opening a session, such error message could show up
 ![](https://github.com/vucml/psychopynetstation/blob/master/img/netampserror.png)
 
 Solution: 
-  - Of course, make sure the physical wires are connected properly 
-  - Often times, it's likely that NetStation did not quit out properly. Simply quit out from NetStation again and relaunch it. 
+  - Make sure the physical wires are fully connected properly 
+  - Often times, it's likely that NetStation did not quit properly. Simply quit and restart NetStation (not just ending session, but exiting the software completely)
+
+### Error Message with 'Socket'
+Error message showing 'socket' issue is likely due to not having proper connection. 
+
+Solution: 
+  - Make sure configured workbench is turned on and waveforms are displayed in NetStation 
+  - Make sure PsychoPy code has proper IP address and port number Refer: [Hardware Setup](https://github.com/vucml/psychopynetstation/wiki/Hardware_Setup#2-psychopystimulus-computerc-3po-black-dotted-area)
